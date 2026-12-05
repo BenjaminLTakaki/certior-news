@@ -1,0 +1,3791 @@
+[
+ {
+  "day": "2026-12-05",
+  "headline": "Trump picks Waltz as press secretary despite Signal chat scandal",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 3,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Trump Names Mike Waltz Press Secretary | Pak PM: Hostage Release Top Priority"
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "BREAKING: Mike Waltz named new White House press secretary"
+   }
+  },
+  "outlets": 7,
+  "score": 16.8896,
+  "clips": [
+   "2HOTVKCOawg",
+   "60YprmZYmbQ",
+   "ExqWmUG1hRo",
+   "iNOItyGuMcM",
+   "p8APG37FFMk",
+   "sMVTTGow45Y",
+   "tDS5i0BiQHc",
+   "yMf9FNnMDfM"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "Balochistan CM: Five Killed in Mine Attack |Tanker Catches Fire Off UAE After Attack",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CBC News",
+    "title": "Militants attack Canadian-run mine in Pakistan, killing 5 people"
+   },
+   "center": {
+    "channel": "WION",
+    "title": "Balochistan CM: Five Killed in Mine Attack |Tanker Catches Fire Off UAE After Attack"
+   },
+   "right": {
+    "channel": "India Today",
+    "title": "Pakistan Launches Rescue Operation After Attack On Reko Diq Mining Camp"
+   }
+  },
+  "outlets": 6,
+  "score": 14.9682,
+  "clips": [
+   "1uOOdFfA6D4",
+   "3Q8C7qOsaKU",
+   "8u8QRxDDchc",
+   "CDSbS0zC3rM",
+   "H5iS7miuC7I",
+   "J7oMlQrICwQ",
+   "Klkz35CUQiw",
+   "biSEvGfhlZY",
+   "ovOAlPoKB0Q",
+   "wc8kyLOKAt8"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "26 dead after truck fire in China highway tunnel",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 1,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Deadly China Tunnel Fire Kills 26 | Tanker Catches Fire Off UAE After Attack"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "Truck fire inside tunnel kills 26 people in southeastern China"
+   }
+  },
+  "outlets": 5,
+  "score": 12.9327,
+  "clips": [
+   "2Nk_CNAnepk",
+   "DW7YZpog9IM",
+   "LRQDg1ZZ30M",
+   "PkSXmcju3qk",
+   "tiRNRYJrIVY",
+   "zQKoTT3Wpgw"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "MI6 chief gives 'catastrophic' AI warning and calls for 'hotline' with China",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Britain Calls For West-China Crisis Hotlines to Prevent AI Disasters"
+   },
+   "right": {
+    "channel": "The Telegraph",
+    "title": "MI6 chief: Brace for more AI attacks from Russia"
+   }
+  },
+  "outlets": 4,
+  "score": 11.8839,
+  "clips": [
+   "5C59Vq-Sq7M",
+   "5wZSpC1SXjU",
+   "gilGgWqv2yw",
+   "rxJeTxJGw4o"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "ICE officer shoots man in Texas in latest crackdown on immigration",
+  "topic": "other",
+  "sides": {
+   "left": 2,
+   "center": 1,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "ICE officer shoots a man near a San Antonio strip mall"
+   },
+   "center": {
+    "channel": "FRANCE 24 English",
+    "title": "ICE officer shoots man in Texas in latest crackdown on immigration"
+   }
+  },
+  "outlets": 3,
+  "score": 8.9312,
+  "clips": [
+   "7bB61vR8Z6g",
+   "LuokSGnv72k",
+   "SC4EABilpSQ"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "Trump's Golden Shovel Boards Air Force One After TSMC Event",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Trump's Golden Shovel Boards Air Force One After TSMC Event"
+   },
+   "right": {
+    "channel": "NDTV",
+    "title": "On Cam: Donald Trump’s Gold-Plated Shovel Becomes Air Force One Passenger"
+   }
+  },
+  "outlets": 3,
+  "score": 8.7825,
+  "clips": [
+   "XY-eaHTGBEk",
+   "mMfnsbQYV6I",
+   "sZDEBNlozME"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "Doha Forum Kicks Off in Qatar",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 0,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Doha Forum Kicks Off in Qatar"
+   }
+  },
+  "outlets": 3,
+  "score": 4.9625,
+  "clips": [
+   "-m8I7sdSBcs",
+   "mViI-WGC5GI",
+   "rSKLpAoW19Y"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "US Has ‘Total Control’ of Greenland: Trump",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 2,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "right": {
+    "channel": "New York Post",
+    "title": "Trump Mocks Those Who Said He’d Never Get Greenland: ‘Well, It Happened’"
+   }
+  },
+  "outlets": 3,
+  "score": 4.9559,
+  "clips": [
+   "CO2TfqR6BZg",
+   "IWAKFhcU0B4",
+   "awdrLffs0lc"
+  ]
+ },
+ {
+  "day": "2026-12-05",
+  "headline": "Manchester United game in doubt after fans block training ground",
+  "topic": "sports",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 1,
+   "state": 0,
+   "unrated": 1
+  },
+  "by_side": {
+   "right": {
+    "channel": "GB News",
+    "title": "POCH LEFT PUZZLED as Manchester United fans BLOCK TEAM in training ground"
+   },
+   "center": {
+    "channel": "Sky News",
+    "title": "Manchester United game in doubt after fans block training ground"
+   }
+  },
+  "outlets": 3,
+  "score": 2.7969,
+  "clips": [
+   "EYAaR8rM6Io",
+   "HwKW7B5lkbY",
+   "Pz2nzKkBytU",
+   "_aqzlQ8X4P0"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "Donald Trump's former security advisor John Bolton sentenced to six months in prison",
+  "topic": "politics",
+  "sides": {
+   "left": 4,
+   "center": 3,
+   "right": 4,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Why John Bolton’s decades of public service couldn’t keep him out of prison"
+   },
+   "center": {
+    "channel": "BBC News",
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Trump Rips John Bolton as ‘Total Sleazebag’ Following Prison Sentence"
+   }
+  },
+  "outlets": 13,
+  "score": 23.9181,
+  "clips": [
+   "21IoVUf5O-k",
+   "2L4wW6skz8Y",
+   "5mK1D-8Al6I",
+   "6kkO9rzEqX8",
+   "9yqJz6HWJhU",
+   "BhM4EP2QIAs",
+   "JnNxtts8W6g",
+   "NIecrE5yV6k",
+   "TztHiJp9PmU",
+   "XKTpczFmCIQ",
+   "cgT3A02H9i8",
+   "enPblYC120k",
+   "i0FTIgknfbw",
+   "ja5GV9yINCg",
+   "oJLBWTzETMg",
+   "p3rg2p_yVh8",
+   "vkSqNgsJi_o"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "US Destroys Iranian Sea Drone in Strait of Hormuz",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 2,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "Video: US military says it hit an Iran sea drone trying to lay mines"
+   },
+   "right": {
+    "channel": "NDTV",
+    "title": "US Iran | Trump Claims US Has Destroyed Over 13,000 Targets In Iran, Decimated Its Navy & Air Force"
+   }
+  },
+  "outlets": 11,
+  "score": 21.8893,
+  "clips": [
+   "3r4NDTp-ZqM",
+   "5AzLGGNcEbc",
+   "BOX3eUnmsBA",
+   "CW8HEr_M_j4",
+   "EXUb6Lz6mfA",
+   "EbPTqQbFPKM",
+   "FEIfJBUC0ek",
+   "GKwryQJxv74",
+   "HMRyqlWlcII",
+   "I_Y-YiwPTCA",
+   "NFWED6zPElA",
+   "OQTEkuaQi-E",
+   "PH7m1uTEUE4",
+   "Ra7sOXs_Z5Y",
+   "Ry7y03LmPas",
+   "Sy7228Z5IhQ",
+   "U5POz65sN-s",
+   "UG57veCQbSE",
+   "Uz18PkEbx7c",
+   "Zdp67sQ99ec",
+   "_NCZvL2LDUk",
+   "_trtFlCBXaU",
+   "fFlh1e2w6uE",
+   "lNskOwGkVwc",
+   "ogjYTOZuym4",
+   "pKmf6ONRpgU",
+   "uIdD7TL9jmc",
+   "uU-kzUNq7so",
+   "ubVjruFELjU",
+   "wPa7BSwNjpE",
+   "wyljO30a5fs",
+   "xzCgTiDUXu4",
+   "yuwRPMBpTek"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "UK and France accuse Russia of stooping to 'new low' over fake transcript",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 3,
+   "right": 1,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "ABC News Australia",
+    "title": "UK, France criticise Moscow's ‘fake’ transcript on Ukraine war"
+   },
+   "center": {
+    "channel": "Sky News",
+    "title": "Why might Russia make up a UK-France phone call?"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "Russia halts Ukraine talks with Europe over alleged leaked phone call"
+   }
+  },
+  "outlets": 7,
+  "score": 15.9027,
+  "clips": [
+   "8kwAPpIzva0",
+   "AmvKh9ULQKk",
+   "Dh3O_bespRk",
+   "FPj-iTl6OaM",
+   "LiLNTkwwhCg",
+   "PVBpRS6xYu8",
+   "SZq0vf1kyis",
+   "VIslKmcJxuM",
+   "n1xFQ4NsMZ8",
+   "snJ_owZV8MA",
+   "tdg3a0NBlxA"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "Venezuela opposition figure Edmundo González returns from exile",
+  "topic": "politics",
+  "sides": {
+   "left": 3,
+   "center": 0,
+   "right": 1,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "Venezuela's Edmundo González returns home after more than 2 years in exile"
+   },
+   "right": {
+    "channel": "Times of India",
+    "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile"
+   }
+  },
+  "outlets": 6,
+  "score": 15.9159,
+  "clips": [
+   "CivgBdF9qnM",
+   "JXB7KdnBM3I",
+   "rSNPAegq6fQ",
+   "rdT4685_X_M",
+   "yfeB2AExuRU",
+   "zbsfGZyMQUg"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "Photo Emerges of Aircraft That Previously Flew Over Cuba",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Cuba scrambles fighter jet after mystery plane flies over Havana"
+   },
+   "center": {
+    "channel": "WION",
+    "title": "Photo Emerges of Aircraft That Previously Flew Over Cuba"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Low-Flying Aircraft Drops Mysterious Objects As Trump Turns Up Pressure on Cuba"
+   }
+  },
+  "outlets": 6,
+  "score": 14.8636,
+  "clips": [
+   "3RQbfpswG7w",
+   "9_dTanPYUds",
+   "Aif2tg30kcM",
+   "DA_MRxPSFos",
+   "DLc0SyE75Xc",
+   "F1EMpD9FWyc",
+   "KC5o7VdJXt8",
+   "XAO9Op-HQTs",
+   "a4c7XakMOD4",
+   "dPysQRhcD2I",
+   "l9CDnu4DTaQ",
+   "n6jswDQZZuY",
+   "sfDZ4e99AL4",
+   "w6gT8E0w1ms"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "Gambia to Go to Polls on Saturday; System Designed for Low Literacy and Logistical Challenges",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Gambia to Go to Polls on Saturday; System Designed for Low Literacy and Logistical Challenges"
+   }
+  },
+  "outlets": 6,
+  "score": 13.9813,
+  "clips": [
+   "0KN6JTKtERA",
+   "7a80naMjwTI",
+   "JylrG3iWq8g",
+   "U59aWgIZVv4",
+   "UlQ-D_7YMYQ",
+   "XlGz8T7qqhM",
+   "ZB99sFmATGM",
+   "fZdE2WRTocE",
+   "kAqGD3fDNPc",
+   "ksCJck5TGDs",
+   "l231kATqx4c",
+   "loGxljbNWU4",
+   "nhyDlIaNQZg",
+   "vW02ljZ3ZOI"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "Trump renames a California national forest after John Wayne days after airport removal",
+  "topic": "politics",
+  "sides": {
+   "left": 3,
+   "center": 0,
+   "right": 2,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Why John Wayne’s name was removed from Orange County Airport"
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "Trump declares John Wayne’s name will STAY on FAA maps despite California board vote"
+   }
+  },
+  "outlets": 6,
+  "score": 13.8886,
+  "clips": [
+   "0XsaTllNaJA",
+   "5MTPOJq5ZoA",
+   "6Ucj0h0x81Y",
+   "9WrP1CqpHVk",
+   "FB9Oaf4dtXw",
+   "qYPgfIgoJxc"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "US Coast Guard Seizes 19,000 Pounds Cocaine in Pacific Operation",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 2,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "US Coast Guard Seizes 19,000 Pounds Cocaine in Pacific Operation"
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "WATCH: Coast Guard OPENS FIRE on suspected drug boat"
+   }
+  },
+  "outlets": 4,
+  "score": 11.9903,
+  "clips": [
+   "D8mqv69Rb1k",
+   "LSJJe0qbD2M",
+   "ZubFfxY93o4",
+   "fK-DPxzhSvk"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "At least 62 killed in riots over Papua independence movement in Indonesia",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 3,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Riots Linked to Papua Independence Anniversary Rallies Kills At Least 64"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "More than 60 killed, dozens injured in clashes in Papua region"
+   }
+  },
+  "outlets": 4,
+  "score": 9.9691,
+  "clips": [
+   "FkkI8HAoMCA",
+   "j6WfNwDsBEU",
+   "xqRncUllSw4",
+   "ykXbzzV15bU"
+  ]
+ },
+ {
+  "day": "2026-12-04",
+  "headline": "MEA Flags Safety on Indian Seafarers | Fire Kills 5 At Russian Nuclear Site",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 2,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "MEA Flags Safety on Indian Seafarers | Fire Kills 5 At Russian Nuclear Site"
+   },
+   "right": {
+    "channel": "Sky News Australia",
+    "title": "Five people killed at a Russian federal nuclear centre"
+   }
+  },
+  "outlets": 4,
+  "score": 9.961,
+  "clips": [
+   "XjJrS2qCzL0",
+   "hhA6EFg86Ck",
+   "kBLGvTfra0k",
+   "ld7kgdXehiI",
+   "p7JES7IZ16A"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Man rescues motorcyclist from train tracks",
+  "topic": "other",
+  "sides": {
+   "left": 3,
+   "center": 2,
+   "right": 5,
+   "state": 3,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Guardian News",
+    "title": "Unconscious man saved from speeding train in Vietnam"
+   },
+   "center": {
+    "channel": "CNA",
+    "title": "Man pulls dazed motorcyclist off train tracks in the nick of time"
+   },
+   "right": {
+    "channel": "NDTV",
+    "title": "CCTV Captures Incredible Railway Rescue Before High-Speed Train Passes"
+   }
+  },
+  "outlets": 13,
+  "score": 23.9512,
+  "clips": [
+   "2qkL5pUIVQs",
+   "6_CWH_Fk2jc",
+   "8y83JJuHVx4",
+   "Aq6X-dUHnzc",
+   "CG7hAkuhV6o",
+   "FlcAl585eKY",
+   "Hsx_d-TcyPs",
+   "KZZOUSGh0ss",
+   "OexL9cF1cUY",
+   "hU6QZcttsnk",
+   "iIPgaCwGy7E",
+   "rGKYUWxVyeU",
+   "u1bpnhPmWUc",
+   "wnn7UQz9t5s",
+   "z54K5ilKH4I"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Trumps light National Christmas Tree in DC",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 2,
+   "right": 3,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "Trump lights National Christmas Tree, celebrating a Washington holiday tradition"
+   },
+   "center": {
+    "channel": "WION",
+    "title": "Trump Lights National Christmas Tree, Celebrates Washington's Holiday Tradition"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Trump and First Lady Light 2026 National Christmas Tree in Washington"
+   }
+  },
+  "outlets": 8,
+  "score": 18.814,
+  "clips": [
+   "9HutJV7dTCw",
+   "Ksu1zmcx8N4",
+   "PRxgAdMsXek",
+   "STaN52P4cRY",
+   "VjM6L7RKj9g",
+   "Xvz6BW_6t8U",
+   "_nM5uj2gdbA",
+   "fMFLmUksQRU",
+   "jBWtzdxIYWc",
+   "ptCmuf8iZWQ",
+   "roOQKn1gdVU",
+   "uD_aq5esKto"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Strongest El Niño On Record Set To Persist Into 2027, WMO Warns Of Extreme Weather Risks",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CBC News",
+    "title": "Strong El Niño shattering records and could last till May, scientists say"
+   },
+   "center": {
+    "channel": "WION",
+    "title": "Strongest El Niño On Record Set To Persist Into 2027, WMO Warns Of Extreme Weather Risks"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "El Niño could leave millions more facing acute food insecurity"
+   }
+  },
+  "outlets": 6,
+  "score": 16.8949,
+  "clips": [
+   "4Og3KPkyb2w",
+   "E9vhgxl2K80",
+   "Y2EoV1yRUp0",
+   "ZAqm6GeIwRo",
+   "asYB9seQVvA",
+   "uk4ySEryzYA"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Sara Duterte takes the stand in impeachment trial",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 2,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Philippines VP Sara Duterte Takes Witness Stand in Impeachment Trail"
+   },
+   "right": {
+    "channel": "NDTV",
+    "title": "Sara Duterte Trial | 'This Trial Is Politicized': Philippine VP Takes Stand In Impeachment Hearing"
+   }
+  },
+  "outlets": 6,
+  "score": 15.9177,
+  "clips": [
+   "3dLKtLEUlQM",
+   "9-Wk6dd4yis",
+   "98yHBbtazFY",
+   "BTn3aH2hIQU",
+   "Gwfz41Zzee4",
+   "Kk4m3_U1cuM",
+   "MSVnLwuS-r8",
+   "NzXym042lPs",
+   "XtkDEMBRr2w",
+   "YOR_F4jqKdU"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Fire engulfs petrochemical plant in Argentina",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "DW News",
+    "title": "Fire engulfs petrochemical plant in Argentina"
+   }
+  },
+  "outlets": 6,
+  "score": 14.9807,
+  "clips": [
+   "0D8AdEIjXFo",
+   "5Q_-Ze0zjKE",
+   "99WyIYR_t3s",
+   "Zr6Huu_1sXc",
+   "b7FxgRcKBSY",
+   "oFd6VHl3z14"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "US general says 500 troops could deploy to Gaza within 60 days",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 3,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "US General Leading ISF Says Troops Will Be Deployed In Rafah First"
+   },
+   "right": {
+    "channel": "i24NEWS English",
+    "title": "Gaza stabilization force prepares to deploy up to 500 troops within 60 days"
+   }
+  },
+  "outlets": 6,
+  "score": 13.8679,
+  "clips": [
+   "1yx0waQ9xYA",
+   "BqbL_AMNZ4w",
+   "Z8_aZyQN8eE",
+   "fZqw69HvjsU",
+   "jePXNZM-bD4",
+   "lGQ_U2qjhhk"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Trump says he will 'take a look' at Epstein bill passed by Congress",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 4,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Reuters",
+    "title": "Trump says he will 'take a look' at Epstein bill passed by Congress"
+   },
+   "right": {
+    "channel": "Sky News Australia",
+    "title": "‘Nothing to do with me’: Trump clashes with reporters over new Epstein bill"
+   }
+  },
+  "outlets": 6,
+  "score": 12.9027,
+  "clips": [
+   "3hF5Ghr8yR0",
+   "KAD_yNSSwHM",
+   "Yno_HrKlSJQ",
+   "iTc059_T7X0",
+   "jloPqiSksYc",
+   "qNG55fJmT6U",
+   "wkvJPYrca2w",
+   "xLegazcPcMA"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "Salvadoran troops in Haiti secure strategic facilities from gangs",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 1,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Salvadoran Troops Secure Key Haitian Sites"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Haiti & El Salvador Unleash Robot Dogs as Forces Launch Sea Assault"
+   }
+  },
+  "outlets": 5,
+  "score": 14.9357,
+  "clips": [
+   "cq48G6sSmFI",
+   "fK4Ib7N9lOo",
+   "jTmydqvL-GU",
+   "t5Z27JRE9bI",
+   "tIx0Mjs6Kgc",
+   "zXHK18Sj-aU"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "AI, quantum security fears drive bitcoin to 2-year low",
+  "topic": "other",
+  "sides": {
+   "left": 2,
+   "center": 3,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Bloomberg Television",
+    "title": "Crypto’s Crisis of Faith Grows Over AI Threat"
+   },
+   "center": {
+    "channel": "Financial Times",
+    "title": "Could AI break Bitcoin?"
+   }
+  },
+  "outlets": 5,
+  "score": 12.884,
+  "clips": [
+   "0rwTqRIkZoo",
+   "3kh8VYYVuxU",
+   "79E1F6goPho",
+   "D_vQyvsMQp8",
+   "Ez6KgaQ2jCw",
+   "MC3Sqw9hMxQ",
+   "Ntuc4hbE5gY",
+   "S3hRiYyI6Q4",
+   "TPEE8OjAFOY",
+   "YQnPCNNiyZM"
+  ]
+ },
+ {
+  "day": "2026-12-03",
+  "headline": "World's largest wildlife crossing opens in California.",
+  "topic": "other",
+  "sides": {
+   "left": 2,
+   "center": 1,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Guardian News",
+    "title": "World’s largest wildlife bridge opens in Los Angeles"
+   },
+   "center": {
+    "channel": "BBC News",
+    "title": "World's largest wildlife crossing opens in California."
+   }
+  },
+  "outlets": 5,
+  "score": 10.8924,
+  "clips": [
+   "GB4CpJ9ullg",
+   "TGENUEjHSwk",
+   "_wlIrXGsr-4",
+   "a9w_3AbcBVk",
+   "wsE4Hhz3U74"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "What happened in today’s hearing with Nvidia CEO",
+  "topic": "politics",
+  "sides": {
+   "left": 3,
+   "center": 0,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "ABC News Australia",
+    "title": "Crowds show for Nvidia CEO hearing"
+   }
+  },
+  "outlets": 24,
+  "score": 34.655,
+  "clips": [
+   "-65u1bKDI4U",
+   "-H1BEnISlQw",
+   "-HLBYIKY6HI",
+   "-gD7V4V5M4c",
+   "-qz_U16zXq4",
+   "26Y4--I4k2k",
+   "2IhpmUfLDaE",
+   "2Zm2-JJgfoE",
+   "3UsVjlmGg5w",
+   "3kh8VYYVuxU",
+   "3my9Un6zaPc",
+   "3oLExVVDtdc",
+   "40cB4dWkCbQ",
+   "47yZqMQZ7F8",
+   "4MPJTQ0ZS1s",
+   "4TI5a_bY2A8",
+   "4yv92LJg3Jw",
+   "55ypqeIY1xs",
+   "5W75hignb0s",
+   "5hszck63Tl4",
+   "5ugVX1aGgcQ",
+   "65VIZrm7k1k",
+   "6kdOtx0zjh0",
+   "77uisJWbxwk",
+   "7IKZs4Vd7g4",
+   "7qxIrpMWXbk",
+   "8ITI8OPMjL4",
+   "8bxYoRNvsgk",
+   "8zHEpqTTjyA",
+   "92sOqzSrkvI",
+   "9d-YGjA_itA",
+   "A5TEz95rm3o",
+   "A7Uo_raflNQ",
+   "AE2qV-9CN-s",
+   "ARd59J2vMVM",
+   "Audtn-DXaIo",
+   "C38yOCqM1aE",
+   "Chq1vx8eWEU",
+   "DZf_dDTHr-0",
+   "ED65lJ3gT0o",
+   "EfgHIYoxPuE",
+   "Et4mVcN21Go",
+   "Ez6KgaQ2jCw",
+   "F-_h-NQQSZ8",
+   "F4Q0l6Y5ebc",
+   "FDnZ7RSsAQQ",
+   "FL8OuZ47D-s",
+   "FOgX6ERWPLA",
+   "FYEvWXk7gMM",
+   "FdNaeI9jKMU",
+   "FeQfiTiTEmo",
+   "G-63lrplu8M",
+   "G4Lf4929Wwo",
+   "H082Q6a2FG4",
+   "H2m0XQFbyTs",
+   "HHHWzPf0MAo",
+   "HOqLBmVkEKQ",
+   "HS_fX_mOQvc",
+   "HtBAQRTG5KQ",
+   "IT6xbucS4bY",
+   "IVWfs2RXUxc",
+   "IcDHumyICvA",
+   "JwCQnkgTXcU",
+   "KQz9K0HChuI",
+   "KUFH9tV0ht4",
+   "L-m0FgyV3GY",
+   "L5n6MVJXAMU",
+   "LBMBUU2y_Vs",
+   "LPsHjXeyyU8",
+   "LS1fyYRK8QM",
+   "LknmpfDWSuM",
+   "LyjA55Cm0Kk",
+   "M0yW2Dno2CE",
+   "MKONaaQwjBA",
+   "Ntuc4hbE5gY",
+   "OPdYAXmx7cE",
+   "ObWhvqd1Xas",
+   "PW5TGajq_og",
+   "PfCMLZwtgtk",
+   "PrwdgnjDfRU",
+   "PuHjr26z8Ew",
+   "QEvT7sS4yA0",
+   "QGaNo1tVSg4",
+   "QP74DWsIBjc",
+   "QTm9HcVYLQk",
+   "R9SvGV53h18",
+   "Rcif2ugRfdE",
+   "SE1Qo_Net3U",
+   "SN6Wh8CTPoM",
+   "SQrcyPpzlwQ",
+   "SYibkx9ztrM",
+   "SZoeIk7p0DM",
+   "SeUjvyF-ouI",
+   "ShW_WwXmFfE",
+   "SoqgUrC7H8I",
+   "TaBdIHc5-Ss",
+   "TgjM3WpCS44",
+   "UWZL4K26ars",
+   "Uo7Zgs7LSRc",
+   "WZvEcUKjjS8",
+   "Wpg7t1ViCMM",
+   "WrXrWrHGoFg",
+   "XCXuIo4UEeg",
+   "YA09dNVdQ6U",
+   "YQnPCNNiyZM",
+   "YVOGdFk2P_c",
+   "Ytlx-qntz_A",
+   "YweG5ucUlvE",
+   "ZIESGGNdo6U",
+   "ZTaRt2Cyrec",
+   "_MIrm5ybsIg",
+   "_XXNVnueqlc",
+   "__v6jOsodjk",
+   "_m_ZudRv-Os",
+   "a8JbokdUQVs",
+   "aHReP7ZrpZ8",
+   "aHiR0E4LZLA",
+   "aT40dQzaLOg",
+   "aUVYDk69Z7U",
+   "acWu4MNgmoY",
+   "aoWmya93dXo",
+   "avLpnfN1FMs",
+   "bAWNVqm89GI",
+   "bIeqpvMr7Hw",
+   "bSIuHk4fk4o",
+   "boa-EvqFuAs",
+   "bpUQZEAMsjk",
+   "c2Exz1Knf5I",
+   "cLQuyF4Rats",
+   "cQUSH-erXxw",
+   "eT-OWHqHZsw",
+   "eUraX5xluhg",
+   "ec4_cPPrbgU",
+   "fMPIjePu8r4",
+   "fesPri9xFp4",
+   "fxJmEiMR4Xw",
+   "gpalbua3aqI",
+   "hxwpHlck2pU",
+   "jYiTrtlik1w",
+   "jsSLyInwk8E",
+   "k3mzV6o0Q8s",
+   "kUp-c5MKWq4",
+   "kmm3ZkJW5Pg",
+   "l6nABqE3fOY",
+   "lbwhAsnJei4",
+   "lqJvQy6Icps",
+   "ly5hIU-yLL0",
+   "m4f9Mc-B67c",
+   "mKIq4B3HW4M",
+   "mr8XCQ7YzNY",
+   "mr9f_tiReO0",
+   "mtsWNGPykXk",
+   "n4YCN1LIweY",
+   "nF4MYghp8TI",
+   "nVOS-rapF1M",
+   "nq_zOnLBLvU",
+   "oGMq8sZHT7I",
+   "oOlyp9wUMJ4",
+   "oPPWRneSFSs",
+   "oayvX5899Oc",
+   "pYEqFzSlYJU",
+   "pbhny0HlwyM",
+   "plpaDy9yFDQ",
+   "qSXhVpD3EHQ",
+   "rNTqQi43Bx0",
+   "rUR42jSVfts",
+   "sQPpQimh8Qc",
+   "sqhGQnni7DU",
+   "tevQiSEASb4",
+   "tmnXk-lqQYw",
+   "tuf3mLUM7Z8",
+   "u3UgRrCidX4",
+   "uBST6SGOSYM",
+   "uIHwzJP8k-o",
+   "uaPEKBF_2n8",
+   "uv4QfySJwwo",
+   "vl5GHdulfkg",
+   "wUd2hX6Rb1I",
+   "xRfd-hzZ8os",
+   "xfPCt7apRJg",
+   "y4Y24jAxAJo",
+   "y4xU7MuKRnA",
+   "yoUSBs4Hlk4",
+   "zoddOKIJmmw"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Russia steps up strikes across Ukraine amid growing escalation",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 3,
+   "right": 1,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Bloomberg Television",
+    "title": "Russia Strikes Central Kyiv as Daytime Attacks Grow"
+   },
+   "center": {
+    "channel": "BBC News",
+    "title": "A wave of Russian attacks causes chaos in Kyiv."
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "Russia warns Nato over missile defence as Kiev strikes escalate"
+   }
+  },
+  "outlets": 16,
+  "score": 23.8359,
+  "clips": [
+   "-gvPqbPJk0Q",
+   "0s9XVz80XYI",
+   "3Xyipd1GZLs",
+   "498NbBqjZ9g",
+   "5oDLRXOCNuw",
+   "6bkpkrZyINI",
+   "6veSFvdsKvA",
+   "8xVwIhN5MVA",
+   "AJWEMWWrcQA",
+   "BHfwnei5AHg",
+   "D2lzGP7BWJw",
+   "DFNLNPJUbcs",
+   "Fa_FXa31jdw",
+   "G0AJBG2mm6c",
+   "Gb5-5dvi81E",
+   "H6BEVuUmQUM",
+   "HVPQbJp4DSM",
+   "IM3qcaLDdzs",
+   "MYgOJdW2t0c",
+   "Mh6_PmaTa5c",
+   "MiW0kGknJrY",
+   "QGgBLz_BIPw",
+   "QgBjYPRyMUc",
+   "R2JgMLShL70",
+   "VBccXnOKjc8",
+   "VVyVI8KaFlQ",
+   "Vltx2mqUw1w",
+   "WRffvU7OVxg",
+   "XJ5my-3yLqk",
+   "XNH7PJm5Png",
+   "_kslj63ElI0",
+   "_z8EN-k-lQU",
+   "b6arzq270HA",
+   "bXiXh1rz3lo",
+   "fUf9Uurxdpg",
+   "fiTjTcvIP7I",
+   "hLOz8AnsCrM",
+   "k0ScC_R9j-k",
+   "keYLJ5txWkw",
+   "lPBEzI7l3qo",
+   "mMcPSVDD8hw",
+   "n2_WTr_Ng70",
+   "nj0BTlP7F3o",
+   "nuKpA2CWys4",
+   "oCnjOtcIhd4",
+   "okDffVS7BzM",
+   "oxtZPJLm-UQ",
+   "pyoLKy6vHdE",
+   "tunyTrRk5OI",
+   "vsdZ31BEIow",
+   "wTPp0BgMSJQ",
+   "wxQmUw802ms",
+   "xM1HcgkEUv8",
+   "xWTJ2ZYqnuE",
+   "z0mEexWj02M"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Hezbollah supporters block Beirut roads and clash with Lebanese police over weapons case",
+  "topic": "politics",
+  "sides": {
+   "left": 2,
+   "center": 3,
+   "right": 5,
+   "state": 4,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Hezbollah supporters clash with Lebanese government forces"
+   },
+   "center": {
+    "channel": "Reuters",
+    "title": "Hezbollah supporters hold 'day of rage' rally against government"
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "‘DAY OF RAGE’: Hezbollah-backed protests ROCK Lebanon"
+   }
+  },
+  "outlets": 14,
+  "score": 24.9608,
+  "clips": [
+   "0gQ4oAUL6S8",
+   "1079YQuu4uo",
+   "6IZZH7lKffw",
+   "7gPhx_qYpPQ",
+   "7t9jnD3foKg",
+   "88QslqTrN-U",
+   "AMeZ5kuodiU",
+   "HLv6noeqHGA",
+   "OBXBmh42Y0E",
+   "ONSHL7o_Y70",
+   "S7wypdcgUrE",
+   "T2shtlT9ZB8",
+   "ZmWs_Ed0NXM",
+   "ZoOI7oekV78",
+   "_YRCnQ-MnIQ",
+   "_atnf99hwJI",
+   "aIZKW_MwuDc",
+   "bsPsqVmHxdw",
+   "f-0_7h8aLHg",
+   "fN5WfcMgwzg",
+   "gCv2xxoJg8c",
+   "hNQg6HizYfo",
+   "hzV-obvBRBU",
+   "i6Cv2mtYlQg",
+   "iFNKszD_fvk",
+   "kZOFBPSrRVE",
+   "m_K1QPop5hM",
+   "nqHgZvd3nqo",
+   "q-4gNZuRJh8",
+   "rAhs6EYnLpA",
+   "sb60w5HBZ3U",
+   "wiMtCM23VSo",
+   "xFyRKh0MMTc",
+   "xrrPeZPOP7I",
+   "xyX9PpwdjU4",
+   "zXw1qQI3_88"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "6-year-old dies as floods sweep through Gaza",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CBC News",
+    "title": "6-year-old dies as floods sweep through Gaza"
+   }
+  },
+  "outlets": 13,
+  "score": 23.7693,
+  "clips": [
+   "-RDPnZ5EDjM",
+   "0K8-yiaZ-cw",
+   "0edQbXNZ2RM",
+   "2-ZrVxPiGEc",
+   "5I6VB6cAPYQ",
+   "EFPg17SSdxk",
+   "JhNUhrMVcI0",
+   "LOsthqj3Dnk",
+   "MDJY764LJvE",
+   "Mpkt5D8rAWI",
+   "R-JLkFMI8iw",
+   "Raw-82seE00",
+   "T0wr5_pGHOE",
+   "Tvyh5u4RjSU",
+   "UcrWGJvDC-Y",
+   "UxICukU8g5I",
+   "WlkwsAhJ5-c",
+   "X-qUyTjIJLY",
+   "Y1ajjjkwKKY",
+   "ZxaSbzmRzR8",
+   "dWljPVVYH_U",
+   "gPulWCYqjlI",
+   "gzaQq4kpUHs",
+   "kk0doyn8WTY",
+   "laccCuSfYC8",
+   "n8MDFe2JWSI",
+   "nmT5Lmq-iyg",
+   "nsV5fj4toAg",
+   "pc6NJxYEYUM",
+   "swJLtiMLwhs",
+   "t7M8w3DtXUQ",
+   "tGwD_7pvloE",
+   "tTWf4tjXDC0"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Unesco adds Chinese cuisine to cultural heritage list",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "South China Morning Post",
+    "title": "Unesco adds Chinese cuisine to cultural heritage list"
+   },
+   "center": {
+    "channel": "FRANCE 24 English",
+    "title": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "UNESCO adds kaak bread to Intangible Cultural Heritage list"
+   }
+  },
+  "outlets": 6,
+  "score": 13.9896,
+  "clips": [
+   "E6H0ev2hxKw",
+   "GTsLlOwBZF0",
+   "HcltdPZ70Qs",
+   "KoVI-2zPSw4",
+   "f18EJFfzg8I",
+   "fNrnX9PRLE0",
+   "gKrcsGMdCPo",
+   "l9hshbkvzlM",
+   "mYiINtkg2z4",
+   "pKyaN45HFSk",
+   "rSrxh-w8W68"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Shackled and shaved: El Salvador begins mass trial of 560 alleged gang members",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "right": {
+    "channel": "Fox News",
+    "title": "HUNDREDS of alleged gang members face mass trial in El Salvador mega-prison"
+   }
+  },
+  "outlets": 6,
+  "score": 8.0474,
+  "clips": [
+   "49QixQYPSZU",
+   "BAXhGmJ0i1g",
+   "SNR0RpNvii0",
+   "Sck1a25RfO8",
+   "_o3PY07DDg4",
+   "rYFHGuVOdVQ"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Trump receives rug with his face on it from Azerbaijan",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Sky News",
+    "title": "Trump gifted rug with his face on it - as he gives update on Iran"
+   },
+   "right": {
+    "channel": "Sky News Australia",
+    "title": "‘What’s Trump supposed to say?’: Azerbaijani president’s ‘unusual gift’ goes viral"
+   }
+  },
+  "outlets": 6,
+  "score": 5.6666,
+  "clips": [
+   "0joOAPNdWV0",
+   "2AH_TbYE-L8",
+   "2LGS7zHmdI4",
+   "5CfU5TWWD-k",
+   "GOKJDMLdWnA",
+   "V4J7nngOwn4",
+   "nADGr03xK9w",
+   "rRYVSXCnWAQ"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Macron Urges Europe to Compete in AI Race",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 0,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {},
+  "outlets": 5,
+  "score": 5.958,
+  "clips": [
+   "7NHmkw6hXos",
+   "BYjCGvgj4tw",
+   "XexTUNYjR3o",
+   "b6m4Ha2eVhg",
+   "hUoPAqbR10s",
+   "ksoOYeO4S5E",
+   "q6JqcGDB8pQ",
+   "sqCYiOcBTRY"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "MLB lockout: A salary cap fight risks the 2027 season",
+  "topic": "sports",
+  "sides": {
+   "left": 2,
+   "center": 0,
+   "right": 0,
+   "state": 0,
+   "unrated": 1
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "MLB locks out players amid push for salary cap"
+   }
+  },
+  "outlets": 5,
+  "score": 3.5832,
+  "clips": [
+   "5gsCrgQMNsk",
+   "FueGbHLhwrY",
+   "ZLr1_xXIgyo",
+   "csJS5EnzRuo",
+   "hzOBzNOwAzg",
+   "jmBLw97rFlA",
+   "wov7pBFWfVg"
+  ]
+ },
+ {
+  "day": "2026-12-02",
+  "headline": "Trump suggests Oval Office gold decor cost over US$10m during museum visit",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "CNA",
+    "title": "Trump suggests Oval Office gold decor cost over US$10m during museum visit"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Trump Has Hilarious Observation About Recreated Oval Office"
+   }
+  },
+  "outlets": 5,
+  "score": 3.2398,
+  "clips": [
+   "B2NoVGl0OEs",
+   "DFAA8uohSlw",
+   "QKMO0aY-xUA",
+   "_E-IlBwS9UQ",
+   "ob0RYqiJL5g"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Remebering Warren Buffett: Six Decades Of Investing That Reshaped Global Business And Finance",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 1,
+   "state": 0,
+   "unrated": 1
+  },
+  "by_side": {
+   "left": {
+    "channel": "DW News",
+    "title": "What's to become of Warren Buffett's billions?"
+   },
+   "right": {
+    "channel": "Sky News Australia",
+    "title": "'Masterclass': Warren Buffett’s greatest insights remain relevant decades later"
+   }
+  },
+  "outlets": 24,
+  "score": 34.9056,
+  "clips": [
+   "-soUFVEH0P4",
+   "1r2o2yBpThQ",
+   "2WCWkcuHmdE",
+   "2YpmqQutSS4",
+   "2ibk8RkEN8g",
+   "4Y2K3dXaVcQ",
+   "776bDoeqnio",
+   "7NxIvB0vGgE",
+   "90V2SJTCBuM",
+   "98bcT5-txvI",
+   "9el1wH4LSgw",
+   "9vfOfu76C_U",
+   "CXf4Py9jfr0",
+   "DuRMS0uwcCM",
+   "Ej_Aiky2HvQ",
+   "Fl4JVohDptk",
+   "Fnf_c4IlsWA",
+   "H73W3MZKcZ8",
+   "Ht8kcoRL0os",
+   "IV0uSqH6JKs",
+   "KuSq7Ncmo2w",
+   "LR_TSJbWLNQ",
+   "P9YGfrtfXqA",
+   "PyZxZh4_pMU",
+   "QUF4OCHh4TA",
+   "QvvsOW5hmOw",
+   "QxeQbPTJdFs",
+   "TDk8Dqs334I",
+   "TrHFTejZ_uc",
+   "V9_TaMW9Egw",
+   "WmH4rp3wgP4",
+   "XCnfsEyhM_Q",
+   "XR44ebqmdD8",
+   "Y_etjDmE3C8",
+   "ZPuMqA5nLwc",
+   "agi64Gifunc",
+   "ao4guaqwTNQ",
+   "apt_BFxBh4M",
+   "brncL8mV4r8",
+   "cMj3913TD_4",
+   "eAgRSDGv8qs",
+   "f1H4iMIosOc",
+   "fb65IKGO9H8",
+   "fcFTLF2oJ1M",
+   "ffiPXGux6Es",
+   "geWxAZ2hM3E",
+   "hLj275wexIY",
+   "haY0okhSujA",
+   "kXxuUJ7e2vg",
+   "kf0lNpEj79U",
+   "lV4LQE0R4eE",
+   "lvUY1E02OzM",
+   "n4io3gENVgY",
+   "n8f1rQLWXxw",
+   "nyE1vWD_xEw",
+   "o-8kBi0Q5BU",
+   "qpkZcZDaNqs",
+   "rsKY3fpp9ns",
+   "s8IJ8a1cwVg",
+   "tS4UaBBE-_Q",
+   "tqHsdw-ogAQ",
+   "wee4SGtxYKY",
+   "x1btS1W0nKg",
+   "zLPrtsRybiM"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Rubio: Russia Not Serious About Peace | Huang Admits Alice Sought Nvidia Job In China",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Arirang News",
+    "title": "World News: U.S. Secretary of State Rubio tells NATO that Russia is not serious about peace"
+   },
+   "right": {
+    "channel": "India Today",
+    "title": "Marco Rubio Says Russia Is Not Serious About Ukraine Peace Talks"
+   }
+  },
+  "outlets": 20,
+  "score": 23.8786,
+  "clips": [
+   "-7QLTnWLp3Y",
+   "-gD7V4V5M4c",
+   "-qz_U16zXq4",
+   "26Y4--I4k2k",
+   "3my9Un6zaPc",
+   "3oLExVVDtdc",
+   "3sfyOY705v8",
+   "47yZqMQZ7F8",
+   "4DOyumUZe-U",
+   "4MPJTQ0ZS1s",
+   "55ypqeIY1xs",
+   "5W75hignb0s",
+   "5hszck63Tl4",
+   "5ugVX1aGgcQ",
+   "6PJNJIYrUUA",
+   "6kdOtx0zjh0",
+   "7i6qcLJ7xZQ",
+   "7qxIrpMWXbk",
+   "8zHEpqTTjyA",
+   "933YkAlD_0c",
+   "9smOjfBE_xo",
+   "ARd59J2vMVM",
+   "Audtn-DXaIo",
+   "C38yOCqM1aE",
+   "Chq1vx8eWEU",
+   "ED65lJ3gT0o",
+   "EfgHIYoxPuE",
+   "FDnZ7RSsAQQ",
+   "FYEvWXk7gMM",
+   "G-63lrplu8M",
+   "HtBAQRTG5KQ",
+   "JxmGAzDkBmE",
+   "L5n6MVJXAMU",
+   "LyjA55Cm0Kk",
+   "Mh6_PmaTa5c",
+   "MrGTgfOZmDs",
+   "MsU8zLpoz_M",
+   "OJ4-SQWsLZU",
+   "PW5TGajq_og",
+   "PfCMLZwtgtk",
+   "QTm9HcVYLQk",
+   "R9SvGV53h18",
+   "Rcif2ugRfdE",
+   "SN6Wh8CTPoM",
+   "SZoeIk7p0DM",
+   "SeUjvyF-ouI",
+   "ShW_WwXmFfE",
+   "UOrczr0rjOE",
+   "WloN6MO6MjI",
+   "WrXrWrHGoFg",
+   "XCXuIo4UEeg",
+   "YWFUw_9QhEQ",
+   "Zcx-dvGD5Wg",
+   "_MIrm5ybsIg",
+   "_OtQ6IL3QK4",
+   "__v6jOsodjk",
+   "aT40dQzaLOg",
+   "bAWNVqm89GI",
+   "bSIuHk4fk4o",
+   "boa-EvqFuAs",
+   "c2Exz1Knf5I",
+   "cLQuyF4Rats",
+   "dskd-4gWc1s",
+   "eJiCkyblujI",
+   "fesPri9xFp4",
+   "gRURXvh3U7k",
+   "gpalbua3aqI",
+   "hbHVpESLr-s",
+   "hxwpHlck2pU",
+   "iQ3_U_ncOSs",
+   "jYiTrtlik1w",
+   "jsSLyInwk8E",
+   "kUp-c5MKWq4",
+   "lPBEzI7l3qo",
+   "lPIP06W8rXo",
+   "m4f9Mc-B67c",
+   "mr8XCQ7YzNY",
+   "nFJyipbyRMk",
+   "nVb4397YyBA",
+   "nq_zOnLBLvU",
+   "oPPWRneSFSs",
+   "oVYV7uxTEjY",
+   "p7suNXSCnqU",
+   "p_zwNrLrgZE",
+   "qA685uZb4I8",
+   "qSXhVpD3EHQ",
+   "rUR42jSVfts",
+   "ruPXVvIzjSI",
+   "sAWYPrHftPs",
+   "sBWS2PwBjU0",
+   "sqhGQnni7DU",
+   "tevQiSEASb4",
+   "tmnXk-lqQYw",
+   "tuf3mLUM7Z8",
+   "uBST6SGOSYM",
+   "v9DP0UgZrJQ",
+   "yIJ2yr5IZJY",
+   "yoUSBs4Hlk4",
+   "z_lAR-cbSc0"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Russia-Ukraine War: Russia Bombs Kyiv Shopping Mall, Leaves 4 Dead",
+  "topic": "politics",
+  "sides": {
+   "left": 2,
+   "center": 2,
+   "right": 2,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "Fireman bodycam shows devastation in Kyiv shopping mall hit by fatal Russian attack"
+   },
+   "center": {
+    "channel": "FRANCE 24 English",
+    "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of strikes"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Dashcam Video Captures Russian Drone Striking Kyiv Shopping Center in Attack That Killed Four"
+   }
+  },
+  "outlets": 19,
+  "score": 29.8641,
+  "clips": [
+   "-gvPqbPJk0Q",
+   "0s9XVz80XYI",
+   "2GU-fTr4ue4",
+   "498NbBqjZ9g",
+   "5cyhxY66A4I",
+   "5oDLRXOCNuw",
+   "6bkpkrZyINI",
+   "7TqPz7bav7s",
+   "8cfqdXjqUbM",
+   "8xVwIhN5MVA",
+   "92wQpwxrnoc",
+   "9v5YjNdDbRg",
+   "AJWEMWWrcQA",
+   "AU5iGfnZtf8",
+   "BHfwnei5AHg",
+   "D2lzGP7BWJw",
+   "DFNLNPJUbcs",
+   "DcvRlQU4QRQ",
+   "Fa_FXa31jdw",
+   "G0AJBG2mm6c",
+   "H6BEVuUmQUM",
+   "HVPQbJp4DSM",
+   "KLleE9xY1JA",
+   "MH2AOxczwNs",
+   "MYgOJdW2t0c",
+   "MiW0kGknJrY",
+   "N3pFqI7C_UM",
+   "O-WBQK8fke8",
+   "OeDBd2p0fjs",
+   "PcsZvrl_XuA",
+   "QGgBLz_BIPw",
+   "QgBjYPRyMUc",
+   "R2JgMLShL70",
+   "Rqwa4a0UwcI",
+   "VBccXnOKjc8",
+   "VVyVI8KaFlQ",
+   "Vltx2mqUw1w",
+   "WRffvU7OVxg",
+   "XJ5my-3yLqk",
+   "_kslj63ElI0",
+   "_z8EN-k-lQU",
+   "b6arzq270HA",
+   "bXiXh1rz3lo",
+   "fUf9Uurxdpg",
+   "fiTjTcvIP7I",
+   "gTaonEMBRW0",
+   "gdixJ7nF_HM",
+   "hLOz8AnsCrM",
+   "jGy6hBmvXPU",
+   "k0ScC_R9j-k",
+   "keYLJ5txWkw",
+   "l_lha26tlaU",
+   "mMcPSVDD8hw",
+   "mXtBuVLi0qs",
+   "n2_WTr_Ng70",
+   "nj0BTlP7F3o",
+   "nuKpA2CWys4",
+   "oCnjOtcIhd4",
+   "ob8JoxSgGlY",
+   "omBJ7isHzLk",
+   "oxtZPJLm-UQ",
+   "pE8tGn85zWE",
+   "pyoLKy6vHdE",
+   "tunyTrRk5OI",
+   "vsdZ31BEIow",
+   "wTPp0BgMSJQ",
+   "xM1HcgkEUv8",
+   "xWTJ2ZYqnuE",
+   "yW4c9UmVMUA",
+   "z0mEexWj02M"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Omaha reflects on Warren Buffett's legacy",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 2,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "Warren Buffett remembered for generosity in his hometown of Omaha"
+   },
+   "center": {
+    "channel": "Arirang News",
+    "title": "World leaders, CEOs honor 'Oracle of Omaha' Warren Buffett"
+   }
+  },
+  "outlets": 16,
+  "score": 26.9269,
+  "clips": [
+   "0uDX81JvOKg",
+   "3lxOBS4WkNw",
+   "5AFTle1MVbg",
+   "8hXDQHPK6cc",
+   "90V2SJTCBuM",
+   "CC5vMSR9pmY",
+   "CXf4Py9jfr0",
+   "FtA3c7DoGIY",
+   "L48yoTqsVrs",
+   "OAKzAeLgXxA",
+   "QxeQbPTJdFs",
+   "TDk8Dqs334I",
+   "TQcH7Lq4aM0",
+   "UTN7-_ihE0s",
+   "WtO2nVJir1A",
+   "XCnfsEyhM_Q",
+   "XrNOHom-guo",
+   "YEqdPF3DKUI",
+   "YUS3LByrG-w",
+   "YZofmVLlEsU",
+   "Y_etjDmE3C8",
+   "ao4guaqwTNQ",
+   "cMj3913TD_4",
+   "fG0MHwDo2v8",
+   "hsVRBcU5_10",
+   "i6JYNFJb6XM",
+   "kXxuUJ7e2vg",
+   "lKQwhd4whkM",
+   "n4io3gENVgY",
+   "oNO4TBwT-Ks",
+   "ooelQCXPPP8",
+   "p8piWh16qvY",
+   "v_OM0ggLZPg",
+   "wV1DPAmcROs",
+   "wee4SGtxYKY",
+   "z1sjqULjnd8",
+   "zqKB08qQeIQ"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Israeli troops demolish settler outposts in rare West Bank crackdown",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 0,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Reuters",
+    "title": "Israeli troops demolish settler outposts in rare West Bank crackdown"
+   }
+  },
+  "outlets": 16,
+  "score": 26.8698,
+  "clips": [
+   "0en0SkpQAnk",
+   "4w0d8S7p5cA",
+   "6vr9CuZygyw",
+   "75R7DDDjUaY",
+   "7hprH_Oz0j4",
+   "9eUIJuP9a3k",
+   "A8_YzAVJIIk",
+   "AT8p_li6Ybg",
+   "AUnZTdEJaTc",
+   "Bj5xVyZr5RU",
+   "CtBuo0DEyAg",
+   "D2WEp3Ag0c4",
+   "Hk2ZChzNQok",
+   "NRtvPuHNe54",
+   "Q48wrj5DMhc",
+   "QCzmOq5T5kQ",
+   "_HMEoGgI8oQ",
+   "adEXmCrcok4",
+   "bgKY-PDgVPA",
+   "cKtBLUq9_Yc",
+   "cXGAOd7b7Tk",
+   "dgfCMyAhHI4",
+   "doLgs0uxb2I",
+   "dskd-4gWc1s",
+   "eSBP29zJurE",
+   "flwl4zJk3qE",
+   "hYZWaTdFIcA",
+   "hyfd9oLe6_Q",
+   "j2WlGWJUrEg",
+   "jLY2yR1r1eM",
+   "jTHBco_A4r0",
+   "kuBgYBCs_FQ",
+   "mRlCwepkNMo",
+   "mcEERnlpXXg",
+   "mhGa7P0cqto",
+   "n_86RpzvvMQ",
+   "oFAt4uL5xMg",
+   "vHK7yqWlE0I",
+   "yIJ2yr5IZJY",
+   "yfvUX1PjXZk",
+   "z_lAR-cbSc0",
+   "zjBndpyowvQ"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Ukraine: Projectile damages National Opera and German embassy in Kyiv",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "FRANCE 24 English",
+    "title": "Ukraine: Projectile damages National Opera and German embassy in Kyiv"
+   }
+  },
+  "outlets": 16,
+  "score": 22.8868,
+  "clips": [
+   "-gvPqbPJk0Q",
+   "0s9XVz80XYI",
+   "2GU-fTr4ue4",
+   "3Xyipd1GZLs",
+   "498NbBqjZ9g",
+   "4Xm3G3xihu8",
+   "5FIaxwUqzEw",
+   "5oDLRXOCNuw",
+   "6bkpkrZyINI",
+   "7TqPz7bav7s",
+   "8xVwIhN5MVA",
+   "92wQpwxrnoc",
+   "9v5YjNdDbRg",
+   "ADnLgQpr0mE",
+   "AJWEMWWrcQA",
+   "BHfwnei5AHg",
+   "DFNLNPJUbcs",
+   "DcvRlQU4QRQ",
+   "Fa_FXa31jdw",
+   "G0AJBG2mm6c",
+   "H6BEVuUmQUM",
+   "H9P6nJvFvwo",
+   "KLleE9xY1JA",
+   "MH2AOxczwNs",
+   "MiW0kGknJrY",
+   "N3pFqI7C_UM",
+   "O-WBQK8fke8",
+   "PcsZvrl_XuA",
+   "QGgBLz_BIPw",
+   "QgBjYPRyMUc",
+   "R2JgMLShL70",
+   "Rqwa4a0UwcI",
+   "Unt0YzLJIUU",
+   "VBccXnOKjc8",
+   "VVyVI8KaFlQ",
+   "Vltx2mqUw1w",
+   "WRffvU7OVxg",
+   "XJ5my-3yLqk",
+   "dFfQVb12bvY",
+   "fUf9Uurxdpg",
+   "fiTjTcvIP7I",
+   "gTaonEMBRW0",
+   "hLOz8AnsCrM",
+   "jGy6hBmvXPU",
+   "k0ScC_R9j-k",
+   "keYLJ5txWkw",
+   "mMcPSVDD8hw",
+   "n2_WTr_Ng70",
+   "nj0BTlP7F3o",
+   "nuKpA2CWys4",
+   "oCnjOtcIhd4",
+   "ob8JoxSgGlY",
+   "omBJ7isHzLk",
+   "oxtZPJLm-UQ",
+   "tunyTrRk5OI",
+   "vsdZ31BEIow",
+   "wTPp0BgMSJQ",
+   "xM1HcgkEUv8",
+   "xWTJ2ZYqnuE",
+   "yW4c9UmVMUA",
+   "z0mEexWj02M"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Are you scared about AI breaking encryption?",
+  "topic": "other",
+  "sides": {
+   "left": 3,
+   "center": 4,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Bloomberg Television",
+    "title": "AI Fears Prompt Joint Call to Overhaul Encryption"
+   },
+   "center": {
+    "channel": "Reuters",
+    "title": "Confusion reigns after Big Tech sounds encryption alarm"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "Tech firms urge adoption of advanced encryption over AI threat"
+   }
+  },
+  "outlets": 13,
+  "score": 21.9632,
+  "clips": [
+   "-A9e8L34CqY",
+   "9sNWVqvp3-Q",
+   "C935DDioZTE",
+   "GwtWxuTFLLA",
+   "JRB61sn5mhs",
+   "JjZa0UIqET8",
+   "LYGNg3BAqDA",
+   "MxqM1gHnjkY",
+   "NTRKXzu2a48",
+   "OLLb_LXr-0c",
+   "PI4emo2aQ-E",
+   "R0mQV6K7xV4",
+   "U9kbvjUeaYs",
+   "UECCLATO7R8",
+   "Y1rloIF5t6Y",
+   "dU9h0o3uf2g",
+   "iZCKqCnBQb4",
+   "k5Ocj8AKU-k",
+   "nLk5UFkNV0A",
+   "qs2eQ1VN9S8",
+   "sKjZTaPpijQ",
+   "vf86gifitDM"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "US Senate passes bill to compel release of more Epstein documents.",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 1,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Arirang News",
+    "title": "U.S. Senate unanimously passes Epstein bill"
+   },
+   "right": {
+    "channel": "Sky News Australia",
+    "title": "Epstein bill passes with unanimous vote as Trump is left with decision to sign approval"
+   }
+  },
+  "outlets": 10,
+  "score": 20.9091,
+  "clips": [
+   "3hF5Ghr8yR0",
+   "4lQJcOKMp2Q",
+   "HBczn6RiCj0",
+   "RoLkUea4_j0",
+   "Tv7zfS85yW0",
+   "_oucHaaZ37Y",
+   "_uvvhckjlqc",
+   "efZ3WPFbvWk",
+   "hKLnzqAd9jk",
+   "iTc059_T7X0",
+   "mK71o4p4SBI",
+   "mPwzYstQYYo",
+   "naKToeXa4Sg",
+   "wkvJPYrca2w"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Dashcam footage captures moment Russian drone strikes near Kyiv Opera House.",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 3,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "BBC News",
+    "title": "Dashcam footage captures moment Russian drone strikes near Kyiv Opera House."
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "WATCH: Dramatic dashcam footage shows explosion in Kyiv"
+   }
+  },
+  "outlets": 10,
+  "score": 20.7915,
+  "clips": [
+   "498NbBqjZ9g",
+   "AJWEMWWrcQA",
+   "Fa_FXa31jdw",
+   "Gb5-5dvi81E",
+   "HVPQbJp4DSM",
+   "HjCqjXRBZFM",
+   "MiW0kGknJrY",
+   "OeDBd2p0fjs",
+   "_z8EN-k-lQU",
+   "ahlME7ZgV5M",
+   "fUf9Uurxdpg",
+   "fnOQWNjbEBc",
+   "gTaonEMBRW0",
+   "hm1mRa3vzT8",
+   "oXLNt1TdAHw",
+   "omBJ7isHzLk",
+   "pE8tGn85zWE"
+  ]
+ },
+ {
+  "day": "2026-12-01",
+  "headline": "Chuck Schumer set to become Senate majority leader in 2027",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 2,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "right": {
+    "channel": "TRT World",
+    "title": "US Senate Democrats re-elect Chuck Schumer as leader"
+   }
+  },
+  "outlets": 10,
+  "score": 20.78,
+  "clips": [
+   "1iEYpyDW43c",
+   "3Ub2wCuA9PU",
+   "GbZzsdcxLno",
+   "L--w4Rw3t80",
+   "RrCuTK-c3yc",
+   "Tkpydg_b2Ck",
+   "ZcA08Ho1q3Q",
+   "_G8SE94sm7c",
+   "_LX3qZqYwTc",
+   "_N26-iNa7JQ",
+   "b9u4JtraL1Q",
+   "gx7ykJXO_2I",
+   "iUAg1EkTGgg",
+   "iaY_83IUoxw",
+   "kDw44jMPP4Q",
+   "m0CAslarZPc",
+   "ofw9jzQgC9s",
+   "tDTtKs9kKj0"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Kim Jong-un returns from his China state visit: What did he actually gain?",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Arirang News",
+    "title": "Kim Jong-un returns from his China state visit: What did he actually gain?"
+   }
+  },
+  "outlets": 20,
+  "score": 30.9412,
+  "clips": [
+   "0nepgYLazz0",
+   "18AOiQ06SPw",
+   "2Jo6HKxPfds",
+   "3JkldrcnsAY",
+   "3w7J3DJStJc",
+   "4KF7YjNiT9g",
+   "5PSKS6BY6s0",
+   "5bX3MNKR4Os",
+   "60x5t7gSsDw",
+   "9IjI2y8OR70",
+   "9iglXTyaiMc",
+   "9s9Snd-IReY",
+   "9w0w6hQqdSw",
+   "ALxDijGrTG8",
+   "BygmF2-Q9Xg",
+   "CK_00qnn740",
+   "Ce5B2VG-Nfo",
+   "D9l0O_hnFj8",
+   "DCNg1GcBj18",
+   "DCSxWvv676Y",
+   "EgkUt7Pu_Hc",
+   "FKzrF_QheDU",
+   "GJzp656Z96k",
+   "Gn0_bEd_mcY",
+   "Gs7fiaSap_Q",
+   "Hr5_5qOrCC4",
+   "J-dcOF72T24",
+   "KJokVEe-XQE",
+   "KqWbSkXNZho",
+   "MMTOX56utkg",
+   "N2mooP5bZng",
+   "NMcy2H3Gsiw",
+   "NrXPCeCEYTU",
+   "Os6VC8mjw1o",
+   "Ovg9eHXGHXs",
+   "PFmMuVgdgMs",
+   "Q8vWkrx3brs",
+   "QAKVAB85F9Q",
+   "QQvk3Kir5hY",
+   "RldZ1X9MF4g",
+   "SqsF8uKJXZ4",
+   "UFZmaZ6mNhs",
+   "UGHKL4WhW1Y",
+   "Y-qMYNFxDO0",
+   "YszwfSBHW1I",
+   "_w-GAdT2ueM",
+   "am2eW9YJsUs",
+   "b5P_T2nYfHY",
+   "c-FTVQEzCoc",
+   "cS_5Elfrnxs",
+   "guRxjO3iJKQ",
+   "hNyy36cJEgg",
+   "iaGbnUdtTE0",
+   "iiufNYtIcIQ",
+   "jROTJby8R6c",
+   "kkycbbq9uZ0",
+   "miBWbKxcDQg",
+   "n9oRo96onr8",
+   "ng0qnHHpEb4",
+   "oAeA44wzwQQ",
+   "oH1ZRg4HhTo",
+   "oXBDiQXJz3c",
+   "oits0vrdHss",
+   "qb93Ec7pci4",
+   "qi0yfTm1uQk",
+   "sEdcbVjQ9xE",
+   "tOrJyawJ-QI",
+   "uvg7a5ctFc0",
+   "v9JVUiV68TQ",
+   "w2DWKev4eyw",
+   "w6_jB4QOo-4",
+   "zCUdI38ts-g"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Kim Jong Un visits Tianjin before heading back to North Korea",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "WION",
+    "title": "Kim Jong Un Visits Tianjin Following Talks With Xi Jinping"
+   }
+  },
+  "outlets": 18,
+  "score": 20.9624,
+  "clips": [
+   "0nepgYLazz0",
+   "3JkldrcnsAY",
+   "3w7J3DJStJc",
+   "4KF7YjNiT9g",
+   "5PSKS6BY6s0",
+   "60x5t7gSsDw",
+   "9iglXTyaiMc",
+   "9s9Snd-IReY",
+   "9w0w6hQqdSw",
+   "BygmF2-Q9Xg",
+   "CK_00qnn740",
+   "Ce5B2VG-Nfo",
+   "D9l0O_hnFj8",
+   "DCNg1GcBj18",
+   "DCSxWvv676Y",
+   "EgkUt7Pu_Hc",
+   "FKzrF_QheDU",
+   "Gn0_bEd_mcY",
+   "Gn7Y1aTuJhE",
+   "H0eRT0GIkZ8",
+   "I2sRs54FujY",
+   "KqWbSkXNZho",
+   "N2mooP5bZng",
+   "NMcy2H3Gsiw",
+   "NrXPCeCEYTU",
+   "Os6VC8mjw1o",
+   "Ovg9eHXGHXs",
+   "PFmMuVgdgMs",
+   "Q2JUr_jio2U",
+   "Q8vWkrx3brs",
+   "QAKVAB85F9Q",
+   "QQvk3Kir5hY",
+   "RldZ1X9MF4g",
+   "SqsF8uKJXZ4",
+   "UFZmaZ6mNhs",
+   "Y-qMYNFxDO0",
+   "_w-GAdT2ueM",
+   "am2eW9YJsUs",
+   "b5P_T2nYfHY",
+   "c-FTVQEzCoc",
+   "cS_5Elfrnxs",
+   "guRxjO3iJKQ",
+   "hNyy36cJEgg",
+   "iaGbnUdtTE0",
+   "iiufNYtIcIQ",
+   "jROTJby8R6c",
+   "kkycbbq9uZ0",
+   "miBWbKxcDQg",
+   "n9oRo96onr8",
+   "ng0qnHHpEb4",
+   "oAeA44wzwQQ",
+   "oH1ZRg4HhTo",
+   "oXBDiQXJz3c",
+   "qb93Ec7pci4",
+   "qi0yfTm1uQk",
+   "sEdcbVjQ9xE",
+   "uvg7a5ctFc0",
+   "v9JVUiV68TQ",
+   "w2DWKev4eyw",
+   "w6_jB4QOo-4",
+   "zCUdI38ts-g"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Estonia closing Russian borders",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "FRANCE 24 English",
+    "title": "Is NATO ready for a Russian attack on Estonia? Military exercises on the border"
+   }
+  },
+  "outlets": 15,
+  "score": 25.9525,
+  "clips": [
+   "0stV7mXp0MA",
+   "1kkBMG5KHSE",
+   "2F1YWEumD5g",
+   "3BrDfVmO3Es",
+   "593-yfqqkpw",
+   "6PrcUlStpxQ",
+   "8Y0VC9vbnAg",
+   "8dxJLI-uTnY",
+   "9AuP5z-ysew",
+   "Aou3Wyo1jK8",
+   "BIU7eAAnlnw",
+   "BKOqQJ0kZu8",
+   "CJWKm_OYRj4",
+   "Ez5sqXT05lQ",
+   "FVJxeX7Bzk8",
+   "KJ1b_ERHWok",
+   "MsaGN82jVoY",
+   "NAfPmiI8-xw",
+   "NGCcZMIFdnY",
+   "PNmTMJZStXo",
+   "QDVRJkXqb-4",
+   "S93TW6PwFOw",
+   "THkeHFF88Pg",
+   "UXYzSio3x3Q",
+   "VKlxxfD9N1I",
+   "VdU2SZ2XTXI",
+   "W6p0b5De7dk",
+   "Xn3CLsCf1es",
+   "bRytGLiHjhI",
+   "dQawB8XZJI8",
+   "hHe9e0q7cZE",
+   "kgSjlX1mzso",
+   "l8Oo-9-I86M",
+   "mmlL6Df3H2o",
+   "mpXo5ImFEkY",
+   "pXH-wUNnsCY",
+   "uaeI-SrDk3k",
+   "w1beO_jhai4",
+   "xMlinK7kZW8",
+   "zjj38Ur8nWA"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Rescuers pull two people and dog from Arizona floods",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Two people and a dog pulled from car submerged in floodwater"
+   },
+   "center": {
+    "channel": "Reuters",
+    "title": "Rescuers pull two people and dog from Arizona floods"
+   }
+  },
+  "outlets": 14,
+  "score": 24.9478,
+  "clips": [
+   "18_vxwtCXdw",
+   "2HQCEzKE0-U",
+   "2gNEDiXzvhY",
+   "3T7T9nxd9yQ",
+   "46ojFmWr4Wk",
+   "59RwG5PcrbQ",
+   "7-Yv0L2vpz8",
+   "9zUk5cJDNrY",
+   "AXohBhcGfoQ",
+   "EDPhxefdYR4",
+   "FqLpLvfSxWg",
+   "GhhXjEXTD88",
+   "H8gKFAWcdfQ",
+   "HbzFCFgjPeA",
+   "IxzuF5HhdEo",
+   "LBB_12KXiGY",
+   "Lvjk2TiYZwQ",
+   "LxtVSGMC198",
+   "LzWk16kxPpU",
+   "MuUNXrX1pBY",
+   "N_UdV0MlYvM",
+   "OM1OvRRxlGs",
+   "Q55c3inV42k",
+   "RzHQzRsfIXk",
+   "SqBKc6Vf6Lw",
+   "VFPj4ZjmJkk",
+   "VdKDQihjgmQ",
+   "WaXC0jteCfM",
+   "WacVQaauRGs",
+   "X2AYHhRijbE",
+   "ZTohlHq7ojU",
+   "aBzzPgc22so",
+   "bhyrsxlJqDw",
+   "cCqJ7hMjXbY",
+   "dlck-O0Tv7U",
+   "eIjiyKID6ZE",
+   "eKPWW_2ppyc",
+   "eyirIMYbGXg",
+   "iG8vfdekyS4",
+   "iyPo8y55pcE",
+   "jhixu-26_Hc",
+   "lVIhlmfLCKQ",
+   "npMIC5mKOg0",
+   "p0ixV103El8",
+   "uIjYDreK48c",
+   "v86zTqP8knY",
+   "vN-9biQi238",
+   "vdPtH2MvHa8",
+   "wPT1DXBj8fY",
+   "waR4yZuDq5E",
+   "xVcwau6TOh4",
+   "xd2z6WivEoQ",
+   "zBnjWq4s2po"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Surfers ride floodwaters in San Diego after a powerful storm",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Associated Press",
+    "title": "Surfers ride floodwaters in San Diego after a powerful storm"
+   },
+   "right": {
+    "channel": "New York Post",
+    "title": "Surfers Catch Waves Down Flooded California Streets"
+   }
+  },
+  "outlets": 13,
+  "score": 23.9659,
+  "clips": [
+   "0WUWl3oZLkk",
+   "18_vxwtCXdw",
+   "2HQCEzKE0-U",
+   "2JKr5i2wnjs",
+   "2gNEDiXzvhY",
+   "3T7T9nxd9yQ",
+   "59RwG5PcrbQ",
+   "7-Yv0L2vpz8",
+   "7mPhD6E8MVE",
+   "AXohBhcGfoQ",
+   "EDPhxefdYR4",
+   "FqLpLvfSxWg",
+   "GhhXjEXTD88",
+   "H8gKFAWcdfQ",
+   "HbzFCFgjPeA",
+   "HqUMFqi9PDQ",
+   "IxzuF5HhdEo",
+   "Jsk6U_B0BWM",
+   "LBB_12KXiGY",
+   "Lvjk2TiYZwQ",
+   "LxtVSGMC198",
+   "LzWk16kxPpU",
+   "MuUNXrX1pBY",
+   "N_UdV0MlYvM",
+   "OM1OvRRxlGs",
+   "RzHQzRsfIXk",
+   "SqBKc6Vf6Lw",
+   "VFPj4ZjmJkk",
+   "VdKDQihjgmQ",
+   "WaXC0jteCfM",
+   "WacVQaauRGs",
+   "X2AYHhRijbE",
+   "X7dPnprJYnQ",
+   "ZTohlHq7ojU",
+   "bhyrsxlJqDw",
+   "cCqJ7hMjXbY",
+   "d4yjKmeQBSQ",
+   "dlck-O0Tv7U",
+   "eIjiyKID6ZE",
+   "eKPWW_2ppyc",
+   "eNmt8judVn4",
+   "eyirIMYbGXg",
+   "i-OLF5gAMJQ",
+   "iG8vfdekyS4",
+   "iyPo8y55pcE",
+   "lbnUSF066Gw",
+   "npMIC5mKOg0",
+   "p0ixV103El8",
+   "rVX51rgYS-U",
+   "tOyyzyh3YOI",
+   "v86zTqP8knY",
+   "vN-9biQi238",
+   "vdPtH2MvHa8",
+   "vdfdfa-LxGc",
+   "wPT1DXBj8fY",
+   "waR4yZuDq5E",
+   "xVcwau6TOh4",
+   "zBnjWq4s2po"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "China's Shenzhou-23 returns safely to Earth with Pakistani astronaut",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "DW News",
+    "title": "Pakistan's first astronaut returns from Chinese space station"
+   },
+   "center": {
+    "channel": "CNA",
+    "title": "China's Shenzhou-23 returns safely to Earth with Pakistani astronaut"
+   }
+  },
+  "outlets": 10,
+  "score": 20.8995,
+  "clips": [
+   "55ycGSFUP7w",
+   "6mfEoGZGr9Y",
+   "8O43vy44_aE",
+   "H_Sa1xfjsXo",
+   "NDrNBsvMATs",
+   "OBG_8v-RGZg",
+   "QUCO-AaJ1SI",
+   "Up_2EQQGITI",
+   "_sdPyH9DvNk",
+   "bk7lw-rVkx8",
+   "rEZ8f7s7Suw",
+   "vLekFWIonlA",
+   "vyERo6Z8swg"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Moment girl narrowly escapes train after dashing across tracks in Latvia",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Guardian News",
+    "title": "Video shows moment child narrowly escapes being hit by train"
+   }
+  },
+  "outlets": 9,
+  "score": 17.8728,
+  "clips": [
+   "04LOCR2oWS0",
+   "F2XgyP5XaZY",
+   "GWb9_1igrl0",
+   "IIMVgfvBJho",
+   "L6wN0zATDxQ",
+   "YyKtxOtl3W0",
+   "g-u9dhEjEsg",
+   "kQ-vlW8lyuw",
+   "w3-c1PzNJGs"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "CNN sees ships seized by Iranian navy near the Strait of Hormuz",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "CNN sees ships seized by Iranian navy near the Strait of Hormuz"
+   },
+   "right": {
+    "channel": "Sky News Australia",
+    "title": "US Central Command obliterates Iranian vessel planting mines in the Hormuz Strait"
+   }
+  },
+  "outlets": 8,
+  "score": 17.8414,
+  "clips": [
+   "F0FUmGjg-k8",
+   "NMyH9Krm1BI",
+   "V97fMFG5G4w",
+   "YsrJtBLqboc",
+   "Yzh7dp8UFPM",
+   "fcMqN0mVqBM",
+   "xK9csnPzxcg",
+   "y9QSMWm9ZDk",
+   "yh8zAIdi7LA"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Anti-death penalty activists rally against Nidal Hasan execution",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Reuters",
+    "title": "Anti-death penalty activists rally against Nidal Hasan execution"
+   },
+   "right": {
+    "channel": "NDTV",
+    "title": "2009 Fort Hood Shooter's Execution: Anti-Death Penalty Groups Rally Against Nidal Hasan's Execution"
+   }
+  },
+  "outlets": 8,
+  "score": 16.8679,
+  "clips": [
+   "-iWDbBFidVE",
+   "2stROtoyvTw",
+   "5lKlNHJHrx4",
+   "6AHXXD8mNuI",
+   "85Fxo1IbKBY",
+   "BeyFlUTmy0c",
+   "CkGRxY3HcRg",
+   "DWlXUlh1qHg",
+   "GUgYj2VdXZI",
+   "IVjrZwEfocY",
+   "Rh26g0NAFTI",
+   "Sgv9aZ7RHYs",
+   "WT0JSI8h_nw",
+   "WWOE_JLeHz8",
+   "_K7wT6swVa8",
+   "aMpqapPcC6A",
+   "dLoS7YZJxMA",
+   "dpMeZrODTug",
+   "eLJXXeFo3hM",
+   "gZMgjzDLZwE",
+   "iY-OLWVMfBk",
+   "ilKmE2ih8HY",
+   "kHysud6qDdY",
+   "pav9kpl0I_A",
+   "puvlwqOJ7IU",
+   "qaiJegSpNh0",
+   "qzEosLLWIsE"
+  ]
+ },
+ {
+  "day": "2026-11-30",
+  "headline": "Debris falls from church after 6.8 quake hits southern Mexico",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Debris falls from church after 6.8 quake hits southern Mexico"
+   },
+   "right": {
+    "channel": "TRT World",
+    "title": "Magnitude 6.8 earthquake strikes southern Mexico’s Chiapas state"
+   }
+  },
+  "outlets": 7,
+  "score": 16.944,
+  "clips": [
+   "-5y5cxmR16A",
+   "-sSjjqlW5HQ",
+   "3M0c-87G9kg",
+   "GA2bi0IhHIM",
+   "K7K41zwIgv4",
+   "NVnIUKf0As8",
+   "Opcekn3Btd4",
+   "Tqef98yIe9o",
+   "a0muhBxzDJo",
+   "o-MF_cjBfLA",
+   "yVJMBMcZf_4",
+   "zPdqqGYtSRk"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "US Senator Elizabeth Warren to Nvidia’s Jensen Huang: You lied to the public and investors",
+  "topic": "other",
+  "sides": {
+   "left": 2,
+   "center": 0,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "ABC News Australia",
+    "title": "Elizabeth Warren grills Jensen Huang over reports Nvidia clips were diverted to China"
+   }
+  },
+  "outlets": 20,
+  "score": 30.8398,
+  "clips": [
+   "-65u1bKDI4U",
+   "-H1BEnISlQw",
+   "-HLBYIKY6HI",
+   "-gD7V4V5M4c",
+   "-qz_U16zXq4",
+   "16gzKJprjTU",
+   "1fdTf9T42UM",
+   "26Y4--I4k2k",
+   "29ieeAXAOnI",
+   "2IhpmUfLDaE",
+   "2LXmPBaG8yE",
+   "2MJrF-oLyMc",
+   "2WUer-uUVqw",
+   "2Zm2-JJgfoE",
+   "3-qjW_D_vgk",
+   "3Klst3vFYow",
+   "3N_CF7f67FM",
+   "3UsVjlmGg5w",
+   "3my9Un6zaPc",
+   "3oLExVVDtdc",
+   "40cB4dWkCbQ",
+   "45EKTeXvvpo",
+   "47yZqMQZ7F8",
+   "4A8YLtLQAdU",
+   "4MPJTQ0ZS1s",
+   "4Qz6TWANUhs",
+   "4TI5a_bY2A8",
+   "4Xo4fmzkFo8",
+   "4rCb82N7DSU",
+   "4yv92LJg3Jw",
+   "55ypqeIY1xs",
+   "5BlTss3cMSw",
+   "5W75hignb0s",
+   "5f2yp4xIrTg",
+   "5hszck63Tl4",
+   "5ugVX1aGgcQ",
+   "60nJZObRNfo",
+   "65VIZrm7k1k",
+   "6TJPdeEYGyM",
+   "6aqgLL2xpPc",
+   "6kdOtx0zjh0",
+   "6l0BzzNmVw8",
+   "71EU5x2iAus",
+   "77uisJWbxwk",
+   "7IKZs4Vd7g4",
+   "7MHgEWAYRYw",
+   "7iSTfM9FD_c",
+   "7qxIrpMWXbk",
+   "81LtWA9iIV8",
+   "8ITI8OPMjL4",
+   "8bxYoRNvsgk",
+   "8zHEpqTTjyA",
+   "92sOqzSrkvI",
+   "9CnOGCkzsJ4",
+   "9d-YGjA_itA",
+   "9qcbXF_i-9Y",
+   "A5TEz95rm3o",
+   "A7Uo_raflNQ",
+   "AE2qV-9CN-s",
+   "ARd59J2vMVM",
+   "Ae7bluAQCnE",
+   "Audtn-DXaIo",
+   "BG_TqgAm0Hk",
+   "C38yOCqM1aE",
+   "C5GiG1YwjpE",
+   "CKl6VTjqcDQ",
+   "Chq1vx8eWEU",
+   "D4S3h758BuY",
+   "DZf_dDTHr-0",
+   "ED65lJ3gT0o",
+   "EVWzweOre8k",
+   "EfgHIYoxPuE",
+   "Et4mVcN21Go",
+   "F-_h-NQQSZ8",
+   "F4Q0l6Y5ebc",
+   "F4vO7JkzmNM",
+   "FDnZ7RSsAQQ",
+   "FL8OuZ47D-s",
+   "FOgX6ERWPLA",
+   "FYEvWXk7gMM",
+   "FdNaeI9jKMU",
+   "FeJ8jaOb9YI",
+   "FeQfiTiTEmo",
+   "FuEqF44PzQw",
+   "G-63lrplu8M",
+   "G4Lf4929Wwo",
+   "H082Q6a2FG4",
+   "H2m0XQFbyTs",
+   "HFsRQrJVL5o",
+   "HHHWzPf0MAo",
+   "HOqLBmVkEKQ",
+   "HS_fX_mOQvc",
+   "HaQBsWp8qCc",
+   "HtBAQRTG5KQ",
+   "IT6xbucS4bY",
+   "IVWfs2RXUxc",
+   "IcDHumyICvA",
+   "JwCQnkgTXcU",
+   "KBa86NgG1N0",
+   "KUFH9tV0ht4",
+   "L-m0FgyV3GY",
+   "L4Re01ZGlzE",
+   "L5n6MVJXAMU",
+   "LBMBUU2y_Vs",
+   "LB_tAvJcqdM",
+   "LOCkYArvbog",
+   "LPsHjXeyyU8",
+   "LS1fyYRK8QM",
+   "LWALBD_swew",
+   "LYixQe2xWR8",
+   "Ld50vPzzDYQ",
+   "LknmpfDWSuM",
+   "LyjA55Cm0Kk",
+   "M0yW2Dno2CE",
+   "MKONaaQwjBA",
+   "NZGx9RqXKh0",
+   "NaBgDORJ7wI",
+   "NudVOHHJT54",
+   "O9npnLAMyoU",
+   "OI3Yvth8i1w",
+   "OIRpsYSIhvw",
+   "OPdYAXmx7cE",
+   "ObWhvqd1Xas",
+   "OrPC29fEAQ4",
+   "PREavRhSv6c",
+   "PW5TGajq_og",
+   "PcYmGC_uw5w",
+   "PfCMLZwtgtk",
+   "PrwdgnjDfRU",
+   "PuHjr26z8Ew",
+   "Q27YwyQcI38",
+   "QAxxd_PfwuU",
+   "QEvT7sS4yA0",
+   "QGaNo1tVSg4",
+   "QP74DWsIBjc",
+   "QTm9HcVYLQk",
+   "QydI8QKjbxU",
+   "R9SvGV53h18",
+   "RPBwNefik-s",
+   "Rcif2ugRfdE",
+   "S-g_s5SxF90",
+   "S31o_JQobAo",
+   "SE1Qo_Net3U",
+   "SKZ7kgynTu0",
+   "SN6Wh8CTPoM",
+   "SQrcyPpzlwQ",
+   "SYibkx9ztrM",
+   "SZoeIk7p0DM",
+   "SeUjvyF-ouI",
+   "ShW_WwXmFfE",
+   "SoqgUrC7H8I",
+   "TaBdIHc5-Ss",
+   "TgjM3WpCS44",
+   "UWZL4K26ars",
+   "UgqE82NSmOo",
+   "Uo7Zgs7LSRc",
+   "WZvEcUKjjS8",
+   "Wpg7t1ViCMM",
+   "WrXrWrHGoFg",
+   "WyS_fJW07a8",
+   "WyyTp5YkczU",
+   "X3olZ8S8cak",
+   "XCXuIo4UEeg",
+   "YA09dNVdQ6U",
+   "YVOGdFk2P_c",
+   "Ytlx-qntz_A",
+   "YweG5ucUlvE",
+   "YzhNb-QQD_4",
+   "ZIESGGNdo6U",
+   "ZMwWKDSpFJo",
+   "ZOil5fE8mUU",
+   "ZTaRt2Cyrec",
+   "Z_v3yfHF9sk",
+   "Zv3Taa_L78o",
+   "_MIrm5ybsIg",
+   "_UN6CM8noG0",
+   "_XXNVnueqlc",
+   "__v6jOsodjk",
+   "_h7lh8-oGso",
+   "_m_ZudRv-Os",
+   "_vKEK3xd3YY",
+   "a8JbokdUQVs",
+   "aE7GHJDTLpU",
+   "aHReP7ZrpZ8",
+   "aHiR0E4LZLA",
+   "aT40dQzaLOg",
+   "aUVYDk69Z7U",
+   "acWu4MNgmoY",
+   "acg5Mzpiv50",
+   "aoWmya93dXo",
+   "aow9CaSLQzE",
+   "avLpnfN1FMs",
+   "b4J7EQaaHsw",
+   "bAWNVqm89GI",
+   "bIeqpvMr7Hw",
+   "bSIuHk4fk4o",
+   "boa-EvqFuAs",
+   "c2Exz1Knf5I",
+   "cLQuyF4Rats",
+   "cQUSH-erXxw",
+   "d7ReeM9MJ4g",
+   "e01AWwOE7-o",
+   "eT-OWHqHZsw",
+   "eUraX5xluhg",
+   "ec4_cPPrbgU",
+   "em0ETYPOGvY",
+   "fOpQl4I4T4o",
+   "fbpPHygZ9RE",
+   "fesPri9xFp4",
+   "fvjOj4wqpjY",
+   "fy_oS_fShlQ",
+   "g1pTgzdFuxY",
+   "gpalbua3aqI",
+   "hOeFtZGjCko",
+   "hxwpHlck2pU",
+   "iDmAQf63mYI",
+   "iUApjGOe5Gs",
+   "j4qvmEkiaS4",
+   "jYiTrtlik1w",
+   "jnvhjuyLWIY",
+   "jsSLyInwk8E",
+   "k3mzV6o0Q8s",
+   "kUp-c5MKWq4",
+   "kgJVIoSVbC4",
+   "kiz2znZiwZY",
+   "kmm3ZkJW5Pg",
+   "l6nABqE3fOY",
+   "lL_WwG9J3Oc",
+   "lPIP06W8rXo",
+   "lbwhAsnJei4",
+   "lmAr7bziiuU",
+   "lqJvQy6Icps",
+   "ly5hIU-yLL0",
+   "m4f9Mc-B67c",
+   "mKIq4B3HW4M",
+   "mi98vc_5178",
+   "mr8XCQ7YzNY",
+   "mr9f_tiReO0",
+   "mtsWNGPykXk",
+   "n2VafLWJF88",
+   "n4YCN1LIweY",
+   "nF4MYghp8TI",
+   "nVOS-rapF1M",
+   "nq_zOnLBLvU",
+   "oF9kSyQ1hys",
+   "oGMq8sZHT7I",
+   "oLfHwzNB1qg",
+   "oOlyp9wUMJ4",
+   "oPPWRneSFSs",
+   "oayvX5899Oc",
+   "p8sQ4H7aS54",
+   "pXKSfWhsiQY",
+   "pYEqFzSlYJU",
+   "pbhny0HlwyM",
+   "qDogZ08WcrY",
+   "qSXhVpD3EHQ",
+   "qZN7RwN20gc",
+   "rNTqQi43Bx0",
+   "rUR42jSVfts",
+   "sQPpQimh8Qc",
+   "sqhGQnni7DU",
+   "t-2-jvqm2ck",
+   "tevQiSEASb4",
+   "tmnXk-lqQYw",
+   "tuf3mLUM7Z8",
+   "u3UgRrCidX4",
+   "uBST6SGOSYM",
+   "uGfBotg-HQU",
+   "uIHwzJP8k-o",
+   "uWRmgzdjG2Q",
+   "uaPEKBF_2n8",
+   "uv4QfySJwwo",
+   "vMfNDOlP7TM",
+   "vNNytn-s6UI",
+   "vhtmYeLYXKs",
+   "vl5GHdulfkg",
+   "wUd2hX6Rb1I",
+   "wzQhILGUwEw",
+   "xGWsk5uzS2U",
+   "xROxICwlQ38",
+   "xZejVlrCKLM",
+   "xfPCt7apRJg",
+   "y4Y24jAxAJo",
+   "y4xU7MuKRnA",
+   "yIwKp5e7wkM",
+   "yoUSBs4Hlk4",
+   "z5B39a1N4ZM",
+   "zVz_abccD6U"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Kennedy presses Huang on status of employee he had an affair with",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "CNN",
+    "title": "Kennedy presses Huang on status of employee he had an affair with"
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "Sen John Kennedy MOCKS Jensen Huang: 'Do you think Elvis is still alive?'"
+   }
+  },
+  "outlets": 19,
+  "score": 27.7753,
+  "clips": [
+   "-65u1bKDI4U",
+   "-H1BEnISlQw",
+   "-HLBYIKY6HI",
+   "-ZBcC57G3pI",
+   "-gD7V4V5M4c",
+   "-qz_U16zXq4",
+   "16gzKJprjTU",
+   "26Y4--I4k2k",
+   "29ieeAXAOnI",
+   "2IhpmUfLDaE",
+   "2MJrF-oLyMc",
+   "2WUer-uUVqw",
+   "2Zm2-JJgfoE",
+   "3-qjW_D_vgk",
+   "3Klst3vFYow",
+   "3UsVjlmGg5w",
+   "3my9Un6zaPc",
+   "3oLExVVDtdc",
+   "40cB4dWkCbQ",
+   "47yZqMQZ7F8",
+   "4EClz8c2npk",
+   "4MPJTQ0ZS1s",
+   "4TI5a_bY2A8",
+   "4rCb82N7DSU",
+   "4yv92LJg3Jw",
+   "55ypqeIY1xs",
+   "5BlTss3cMSw",
+   "5E9QTPrupFY",
+   "5W75hignb0s",
+   "5hszck63Tl4",
+   "5ugVX1aGgcQ",
+   "60nJZObRNfo",
+   "65VIZrm7k1k",
+   "6TJPdeEYGyM",
+   "6aqgLL2xpPc",
+   "6kdOtx0zjh0",
+   "6l0BzzNmVw8",
+   "71EU5x2iAus",
+   "77uisJWbxwk",
+   "7IKZs4Vd7g4",
+   "7i6qcLJ7xZQ",
+   "7iSTfM9FD_c",
+   "7kCiBVuQhLg",
+   "7qxIrpMWXbk",
+   "8ITI8OPMjL4",
+   "8bxYoRNvsgk",
+   "8zHEpqTTjyA",
+   "92sOqzSrkvI",
+   "9CnOGCkzsJ4",
+   "9d-YGjA_itA",
+   "9hyK1LTgXP4",
+   "A5TEz95rm3o",
+   "A7Uo_raflNQ",
+   "AE2qV-9CN-s",
+   "ARd59J2vMVM",
+   "Audtn-DXaIo",
+   "AzB47k6Lo8Q",
+   "BG_TqgAm0Hk",
+   "Bg_VXazVQrE",
+   "C38yOCqM1aE",
+   "CKl6VTjqcDQ",
+   "Chq1vx8eWEU",
+   "DPVXKqTrllY",
+   "DZf_dDTHr-0",
+   "ED65lJ3gT0o",
+   "EaFOcm7Jsqs",
+   "EfgHIYoxPuE",
+   "Et4mVcN21Go",
+   "F-_h-NQQSZ8",
+   "F4Q0l6Y5ebc",
+   "F4vO7JkzmNM",
+   "FDnZ7RSsAQQ",
+   "FL8OuZ47D-s",
+   "FOgX6ERWPLA",
+   "FYEvWXk7gMM",
+   "FdNaeI9jKMU",
+   "FeQfiTiTEmo",
+   "G-63lrplu8M",
+   "G4Lf4929Wwo",
+   "H082Q6a2FG4",
+   "H2m0XQFbyTs",
+   "HFsRQrJVL5o",
+   "HHHWzPf0MAo",
+   "HOqLBmVkEKQ",
+   "HS_fX_mOQvc",
+   "HtBAQRTG5KQ",
+   "IT6xbucS4bY",
+   "IVWfs2RXUxc",
+   "IcDHumyICvA",
+   "JwCQnkgTXcU",
+   "KQz9K0HChuI",
+   "KUFH9tV0ht4",
+   "L-m0FgyV3GY",
+   "L4Re01ZGlzE",
+   "L5n6MVJXAMU",
+   "LBMBUU2y_Vs",
+   "LB_tAvJcqdM",
+   "LOCkYArvbog",
+   "LPsHjXeyyU8",
+   "LS1fyYRK8QM",
+   "LknmpfDWSuM",
+   "LyjA55Cm0Kk",
+   "M0yW2Dno2CE",
+   "MKONaaQwjBA",
+   "NZGx9RqXKh0",
+   "NaBgDORJ7wI",
+   "O9npnLAMyoU",
+   "OI3Yvth8i1w",
+   "OIRpsYSIhvw",
+   "OPdYAXmx7cE",
+   "ORLbEtMcgoE",
+   "ObWhvqd1Xas",
+   "OrPC29fEAQ4",
+   "P2-_nGVQ90A",
+   "PKRexEXOWDg",
+   "PREavRhSv6c",
+   "PW5TGajq_og",
+   "PcYmGC_uw5w",
+   "PfCMLZwtgtk",
+   "PrwdgnjDfRU",
+   "PuHjr26z8Ew",
+   "Q27YwyQcI38",
+   "QAxxd_PfwuU",
+   "QEvT7sS4yA0",
+   "QGaNo1tVSg4",
+   "QP74DWsIBjc",
+   "QTm9HcVYLQk",
+   "R9SvGV53h18",
+   "RPBwNefik-s",
+   "Rcif2ugRfdE",
+   "Rj2F-Z7eZUQ",
+   "S-g_s5SxF90",
+   "S31o_JQobAo",
+   "SE1Qo_Net3U",
+   "SKZ7kgynTu0",
+   "SN6Wh8CTPoM",
+   "SQrcyPpzlwQ",
+   "SYibkx9ztrM",
+   "SZoeIk7p0DM",
+   "SeUjvyF-ouI",
+   "ShW_WwXmFfE",
+   "SoqgUrC7H8I",
+   "TgjM3WpCS44",
+   "UYmNnwRM_4g",
+   "Uo7Zgs7LSRc",
+   "WZvEcUKjjS8",
+   "Wpg7t1ViCMM",
+   "WrXrWrHGoFg",
+   "XCXuIo4UEeg",
+   "YA09dNVdQ6U",
+   "YVOGdFk2P_c",
+   "Ytlx-qntz_A",
+   "ZIESGGNdo6U",
+   "ZOil5fE8mUU",
+   "ZTaRt2Cyrec",
+   "Z_v3yfHF9sk",
+   "Zv3Taa_L78o",
+   "_MIrm5ybsIg",
+   "_OtQ6IL3QK4",
+   "_UN6CM8noG0",
+   "_XXNVnueqlc",
+   "__v6jOsodjk",
+   "_m_ZudRv-Os",
+   "_vKEK3xd3YY",
+   "a8JbokdUQVs",
+   "aE7GHJDTLpU",
+   "aHReP7ZrpZ8",
+   "aHiR0E4LZLA",
+   "aT40dQzaLOg",
+   "aUVYDk69Z7U",
+   "acWu4MNgmoY",
+   "acg5Mzpiv50",
+   "aoWmya93dXo",
+   "aow9CaSLQzE",
+   "avLpnfN1FMs",
+   "bAWNVqm89GI",
+   "bIeqpvMr7Hw",
+   "bSIuHk4fk4o",
+   "boa-EvqFuAs",
+   "c2Exz1Knf5I",
+   "cLQuyF4Rats",
+   "cQUSH-erXxw",
+   "cb7BS8Z90Q4",
+   "d7ReeM9MJ4g",
+   "e01AWwOE7-o",
+   "eT-OWHqHZsw",
+   "eUraX5xluhg",
+   "ec4_cPPrbgU",
+   "fMPIjePu8r4",
+   "fesPri9xFp4",
+   "fy_oS_fShlQ",
+   "gURS1nMuF5k",
+   "gpalbua3aqI",
+   "hxwpHlck2pU",
+   "iUApjGOe5Gs",
+   "j7ln-nWLzAg",
+   "jYiTrtlik1w",
+   "jsSLyInwk8E",
+   "k3mzV6o0Q8s",
+   "kUp-c5MKWq4",
+   "kgJVIoSVbC4",
+   "kiz2znZiwZY",
+   "kmm3ZkJW5Pg",
+   "l6nABqE3fOY",
+   "lJZnBFvbrh0",
+   "lPIP06W8rXo",
+   "lbwhAsnJei4",
+   "lqJvQy6Icps",
+   "ly5hIU-yLL0",
+   "m4f9Mc-B67c",
+   "m8UAz5Zrg-4",
+   "mKIq4B3HW4M",
+   "mr8XCQ7YzNY",
+   "mr9f_tiReO0",
+   "n4YCN1LIweY",
+   "nF4MYghp8TI",
+   "nVOS-rapF1M",
+   "naG_PwpgUSs",
+   "nq_zOnLBLvU",
+   "oGMq8sZHT7I",
+   "oOlyp9wUMJ4",
+   "oPPWRneSFSs",
+   "oayvX5899Oc",
+   "pXKSfWhsiQY",
+   "pYEqFzSlYJU",
+   "p_zwNrLrgZE",
+   "pbhny0HlwyM",
+   "qSXhVpD3EHQ",
+   "q_va6e5_uCc",
+   "qxAjw2UycZ8",
+   "rNTqQi43Bx0",
+   "rUR42jSVfts",
+   "sQPpQimh8Qc",
+   "sqhGQnni7DU",
+   "tevQiSEASb4",
+   "tmnXk-lqQYw",
+   "tuf3mLUM7Z8",
+   "u3UgRrCidX4",
+   "uIHwzJP8k-o",
+   "uWRmgzdjG2Q",
+   "uaPEKBF_2n8",
+   "uv4QfySJwwo",
+   "vNNytn-s6UI",
+   "vhtmYeLYXKs",
+   "vl5GHdulfkg",
+   "w36uVD38AIo",
+   "wUd2hX6Rb1I",
+   "xGWsk5uzS2U",
+   "xRfd-hzZ8os",
+   "xZejVlrCKLM",
+   "xfPCt7apRJg",
+   "xiJ-lTmBfpQ",
+   "y4Y24jAxAJo",
+   "y4xU7MuKRnA",
+   "yoUSBs4Hlk4",
+   "z5B39a1N4ZM"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Former Philippine President Duterte pleads not guilty to 3 counts of crimes against humanity",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 0,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "South China Morning Post",
+    "title": "Duterte pleads not guilty at The Hague"
+   }
+  },
+  "outlets": 17,
+  "score": 27.7566,
+  "clips": [
+   "00dg_EDF6qY",
+   "01RwBET3lkg",
+   "3KAe53C-sLM",
+   "3h3hOhgbgAs",
+   "465JUCagqp4",
+   "5rBhm2Xe4tA",
+   "BNDL7hNHnpY",
+   "EDVVaLf_3AA",
+   "J3blUIIgPd4",
+   "J_WaBcRkO3w",
+   "MO1N0yL2dec",
+   "N64W9f_tWVU",
+   "Q3GMohSNhGQ",
+   "RFYZe6Ljf78",
+   "Rbto_x-V3Jo",
+   "RyLKVHyLmGs",
+   "SWFv0_jiTFI",
+   "TPmbiPLVpPo",
+   "UHqkL8rgzW0",
+   "VCx9g8dKpBA",
+   "WoAAU1_pef4",
+   "XfyLedQ-Al0",
+   "Xj8DR3QLORg",
+   "XvSSFfQc_so",
+   "Y7H6QbmUo6E",
+   "Y7cuZ4xrc-E",
+   "YAUQeWOZrto",
+   "cAHrotnrfE8",
+   "dF4dJ1zGL54",
+   "dLHIsm65F-o",
+   "g1NknMKgDLE",
+   "iMms5VS6qk4",
+   "qcutdmpc_ac",
+   "uIWUutFoQMw",
+   "xNXciBpDXx8",
+   "zFBv9xmVl80"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "White House Decked Up For Christmas Celebrations; Melania Unviels 56 Christmas Tree",
+  "topic": "politics",
+  "sides": {
+   "left": 1,
+   "center": 1,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Guardian News",
+    "title": "White House hologram Christmas tree experiences technical difficulties"
+   },
+   "center": {
+    "channel": "WION",
+    "title": "White House Decked Up For Christmas Celebrations; Melania Unviels 56 Christmas Tree"
+   }
+  },
+  "outlets": 10,
+  "score": 20.9109,
+  "clips": [
+   "10vjdWC0MIk",
+   "1IyPaxozbR0",
+   "3yqNv3O88dk",
+   "AJJxyLPHGpc",
+   "Dpar-odRgPQ",
+   "GfVKhoEvfsI",
+   "Hq-XmTp60NI",
+   "L097NDdBqkg",
+   "OxkDladjHE4",
+   "S0f3D21A5GE",
+   "ZtJgArDcF3Y",
+   "eMSOW89Cwr4",
+   "hMfqdXIQMDY",
+   "jtkzSRVECCw",
+   "mmTLLIqdR7Q",
+   "sCRx5kjOhuo",
+   "t7Y_piRqdGE",
+   "x3_WIeiU2Bg",
+   "zpuWwe1ktB0"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Hundreds flee eastern DR Congo into Burundi as rebels advance",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "right": {
+    "channel": "TRT World",
+    "title": "Ebola outbreak and renewed clashes drive DRC civilians into Burundi"
+   }
+  },
+  "outlets": 7,
+  "score": 16.9371,
+  "clips": [
+   "1IgHxVF80GU",
+   "4_TR07764J8",
+   "7Fzi4P0adho",
+   "BUnoTRUOneM",
+   "H1dbbxOTUCE",
+   "IdcXQ51RJgI",
+   "LJhVYoqUGE0",
+   "LcGm-DxNYlc",
+   "LusnI1Ac6dg",
+   "cmB2RO0IlGo",
+   "evbScmVKeZM",
+   "f6h2aJHTZA8",
+   "iXpHSzvpF6s",
+   "jkF_PbpvMOE",
+   "kj3hAPufxww",
+   "lAk2d1IJbjI",
+   "mUtHD8MCP0A"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Crete faces surge of migrant arrivals as Greece considers suspending asylum applications",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 0,
+   "state": 2,
+   "unrated": 0
+  },
+  "by_side": {},
+  "outlets": 7,
+  "score": 14.9108,
+  "clips": [
+   "Jdq5bc6wG5c",
+   "R1vm4D_rFRo",
+   "Safs4dPZt6c",
+   "XiF46qIFUK0",
+   "c3tVjJUxvY0",
+   "iHgRXSHjHfE",
+   "jcjOMbfRRTk",
+   "nSguae60CqY",
+   "uWmrBQGAw2k",
+   "yIJEipIdzwA"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Iran calls seized Starlink equipment 'legitimate spoils' of war",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 0,
+   "right": 1,
+   "state": 1,
+   "unrated": 0
+  },
+  "by_side": {
+   "right": {
+    "channel": "New York Post",
+    "title": "Iran Defends Seized Starlink Devices as ‘lawful spoils'"
+   }
+  },
+  "outlets": 6,
+  "score": 15.9239,
+  "clips": [
+   "6SONRU8ofn8",
+   "8fRzwjNvtiU",
+   "AxM5hlsjSyk",
+   "I6bMtGeLvuE",
+   "NOM77XVPhos",
+   "X_1VLPdR5bs",
+   "ZNpiyg7t3v4",
+   "gCFD8U0daMg"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Beach Boys vocalist Mike Love dies at 85",
+  "topic": "other",
+  "sides": {
+   "left": 0,
+   "center": 1,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Reuters",
+    "title": "Beach Boys vocalist Mike Love dies at 85"
+   },
+   "right": {
+    "channel": "Fox News",
+    "title": "DETAILS: 911 dispatch audio for Beach Boys' Mike Love released"
+   }
+  },
+  "outlets": 6,
+  "score": 15.9028,
+  "clips": [
+   "97FjMY77Zb4",
+   "VkFuIkrZq_w",
+   "YHP5cFIJFMM",
+   "cgIeRSoohgM",
+   "mlOzJt2EnJs",
+   "o8Fo4NOfxRQ",
+   "x5EY5Ri8CHk"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Pakistan Deploying Troops to Saudi Arabia Under Mecca Pact",
+  "topic": "politics",
+  "sides": {
+   "left": 0,
+   "center": 2,
+   "right": 0,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "center": {
+    "channel": "Financial Times",
+    "title": "Why is Pakistan supporting Saudi Arabia's fight against Yemen's Houti rebels?"
+   }
+  },
+  "outlets": 5,
+  "score": 5.9693,
+  "clips": [
+   "J8beh3ZMF6M",
+   "L48w58RiTFw",
+   "TLf0OJB7BPk",
+   "W6ocTbZQf-M",
+   "hczS9MKqpHo",
+   "pvPH2UfsRQI"
+  ]
+ },
+ {
+  "day": "2026-11-29",
+  "headline": "Dogs dress up for charity Christmas walk outside Buckingham Palace",
+  "topic": "other",
+  "sides": {
+   "left": 1,
+   "center": 0,
+   "right": 1,
+   "state": 0,
+   "unrated": 0
+  },
+  "by_side": {
+   "left": {
+    "channel": "Guardian News",
+    "title": "Dogs dress up for charity Christmas walk outside Buckingham Palace"
+   },
+   "right": {
+    "channel": "NDTV",
+    "title": "Hundreds Of Dogs In Santa Costumes Join Christmas Parade Outside Buckingham Palace"
+   }
+  },
+  "outlets": 4,
+  "score": 10.9954,
+  "clips": [
+   "NBK7Zx1gGvM",
+   "aU2O88TKMoY",
+   "kD7-zSGumZA",
+   "neZ1lYxVGXs",
+   "znBbrBL5NYM"
+  ]
+ }
+]
